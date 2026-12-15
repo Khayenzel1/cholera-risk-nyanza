@@ -1,0 +1,1651 @@
+code,name,keph_level,facility_type,owner_group,county,lat,lon
+31501,AAR Health Care (Kenya) Limited-Kisii,3,Basic Health Centre,private,Kisii,-0.657354,34.768425
+32016,AAR Healthcare(K)LTD-United Mall-Kisumu,3,Medical Center,private,Kisumu,-0.0983274,34.7578571
+13461,Abidha Health Centre,3,Basic Health Centre,public,Siaya,-0.15902,34.41064
+23541,Aboge,3,Basic Health Centre,public,Kisumu,-0.051768,34.593671
+20524,Absalom Wangulu Dispensary,2,Dispensary,public,Kisumu,-1.262231,36.817897
+19897,Abundant Life Clinic,2,Medical Clinic,private,Kisumu,-0.12713,34.8245
+25228,Abuoro Health Center,3,HEALTH CENTRE,public,Homa Bay,-0.624484,34.4344282
+27171,Acela Medical Centre,4,HOSPITALS,private,Siaya,-0.09509,34.29486
+24879,ACK St. Stephen's Ralak Medical Clinic,2,Medical Clinic,faith,Siaya,0.299578,34.269008
+13463,Adiedo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.42727,34.60247
+13464,Administration Police Dispensary (Kisumu),2,Dispensary,public,Kisumu,-0.12409,34.75813
+20479,Adoma Medical Clinic,2,Medical Clinic,private,Migori,-1.393622,36.754799
+26944,Advanced Cancer Centre,2,Medical Clinic,private,Kisii,-0.659899,34.773583
+25835,Aego Sagenya Dispensary,2,Dispensary,public,Migori,-1.070741,34.272578
+25539,Africa Inuka Hospital,4,Primary care hospitals,private,Kisumu,-0.113875,34.756797
+31779,Afya Health Systems Organization,2,Dispensary,private,Homa Bay,-0.686765,34.5181867
+29750,Afya Hill Medical Centre,3,Medical Center,private,Nyamira,-0.452985,35.011775
+26801,Agakhan Medical Centre,2,Medical Clinic,private,Homa Bay,-0.525553,34.457722
+13466,Agawo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.467481,34.787401
+13467,Agenga Dispensary,2,Dispensary,public,Migori,-0.91877,34.23407
+22530,Ager Health Centre,3,Basic Health Centre,public,Homa Bay,-0.3801542,34.7912352
+32104,Agiso Healthcare,3,Medical Center,private,Homa Bay,-0.5096373,34.7313878
+28808,AGOK DISPENSARY,2,Dispensary,public,Siaya,-0.34986,34.332853
+19815,Agro Chemical Dispensary,2,Medical Clinic,private,Kisumu,-0.176,36.24414
+23599,Ahava Medical Centre,2,Medical Clinic,private,Kisumu,-0.09979,34.78218
+23327,Ahero Annex Healthcare Ltd,2,Medical Clinic,private,Kisumu,-0.17458,34.91873
+18291,Ahero Medical Centre,3,Medical Center,private,Kisumu,-0.17296,34.92412
+31224,Aimed Health care,2,Medical Clinic,private,Siaya,0.185583,34.29566
+22860,Aimo Dispensary,2,Dispensary,public,Homa Bay,-0.457985,34.754985
+13469,Airport Health Centre,3,Basic Health Centre,public,Kisumu,-0.07331,34.73359
+13471,Akala Health Centre,3,Basic Health Centre,public,Siaya,0.05961,34.42139
+32062,Alara Dispensary,2,Dispensary,public,Migori,-0.767418,34.523509
+22533,Alaro Health Centre,3,Basic Health Centre,ngo,Homa Bay,-0.419571,34.53312498
+16256,Alfa Clinic,2,Medical Clinic,private,Nyamira,-0.82872,35.02643
+28088,Alfombiu Medical Clinic,2,Medical Clinic,private,Kisii,-0.970703,34.677759
+24197,Alluc Medical Centre,2,Medical Center,private,Kisumu,-0.109781,34.452436
+26886,Almond Community Hospital Ltd,3,Nursing Homes,private,Migori,-1.34952,34.69773
+18067,Alpha Community Health Clinic (Migori),2,Medical Clinic,private,Migori,-1.06888,34.46355
+24568,Alpo Medical Centre,2,Medical Clinic,private,Kisumu,-0.164375,35.084227
+13472,Alum Beach Health Centre,3,Basic Health Centre,public,Homa Bay,-0.44673,34.48747
+24400,Amani Medical clinic,2,Medical Clinic,private,Kisumu,-0.027489,34.748896
+30024,Amani Place Medical centre,2,Medical Clinic,private,Homa Bay,-0.3749417,34.646505
+13475,Amatierio Health Centre,3,Basic Health Centre,public,Nyamira,-0.59578,34.96479
+28239,Ambercare Medical Care,3,Medical Center,private,Kisumu,-0.08458,34.76384
+30555,Amira Medical Centre,3,Medical Center,private,Kisii,-0.622873,34.754318
+16768,Amoyo Health Center,3,Basic Health Centre,public,Homa Bay,-0.82297,34.35597
+24421,Amoyo Healthcare Medical Clinic,2,Medical Clinic,private,Siaya,-0.200392,34.2683805
+28772,Amwono Health Centre,2,Basic Health Centre,public,Homa Bay,-0.4015983,34.6005412
+27526,Andingo Rongo,2,Dispensary,public,Kisumu,-0.349032,34.868668
+23478,Andiwo Health Center,3,Basic Health Centre,public,Homa Bay,-0.6299,34.3983
+13478,Aneko Dispensary,2,Dispensary,public,Migori,-0.98,34.15
+17050,Angaga Dispensary,2,Dispensary,public,Migori,-0.98123,34.61518
+24949,Angeline Health Care,2,Medical Clinic,private,Kisumu,-0.096917,34.77879
+22975,Angogo dispensary,2,Dispensary,public,Migori,-0.788395,34.555869
+30691,Anija Community Medical Health Care,2,Medical Center,private,Homa Bay,-0.649888,34.521454
+13480,Anjego Dispensary,2,Dispensary,public,Migori,-1.01652,34.44287
+23578,Anyiko Medical Clinic,2,Medical Clinic,private,Siaya,0.212287,34.2666382
+13482,Anyuongi Dispensary,2,Dispensary,public,Siaya,-0.17618,34.27613
+21220,Anza Mapema Clinic,2,Medical Clinic,ngo,Kisumu,-0.086009,34.765919
+23628,Apida Medical Centre,3,Basic Health Centre,private,Homa Bay,-0.35711239,34.7311119
+25519,Apilo Dispensary,2,Dispensary,public,Migori,-1.062696,34.232098
+30311,Aram Ubuntu Medical Centre,2,Medical Center,private,Siaya,-0.2078198,34.3381279
+29069,Archprime Medical Clinic,2,Medical Center,private,Homa Bay,-0.51142401,34.734843
+24438,Aries Clinic LTD,2,Medical Clinic,private,Kisii,-0.657932,34.771906
+13484,Arito Langi Health Centre,3,Basic Health Centre,public,Kisumu,-0.09448,34.44948
+13486,Arombe Dispensary,2,Dispensary,public,Migori,-1.03484,34.35083
+28500,Arombe Medical Centre,2,Medical Clinic,ngo,Homa Bay,-0.782764,34.3207481
+25089,Arrows Care Medical Centre,3,Medical Center,private,Homa Bay,-0.7181292,34.0848475
+16783,Asayi Dispensary,2,Dispensary,public,Siaya,0.1176,34.37246
+18039,Asembo Bay Clinic,2,Medical Clinic,private,Siaya,-0.1815,34.38582
+17524,Ashburn Ohuru Nursing Home,2,Dispensary,faith,Siaya,0.003228,34.31474
+30833,Askama Medical Centre,2,Medical Clinic,private,Migori,-0.9973055,34.2989329
+16987,Asumbi Annex Dispensary,2,Dispensary,faith,Homa Bay,-0.6246,34.50363
+24681,Asumbi Girls Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.62019,34.61464
+13488,Asumbi Mission Hospital,4,Primary care hospitals,faith,Homa Bay,-0.62079,34.61453
+18610,Atela Health Centre,3,Basic Health Centre,public,Homa Bay,-0.42111,35.00508
+13489,Atemo Health Centre,3,Basic Health Centre,faith,Homa Bay,-0.503,34.83291
+13490,Avenue Health Care Clinic,2,Medical Clinic,private,Kisumu,-0.10463,34.75323
+20123,Avenue Hospital Kisumu,4,Primary care hospitals,private,Kisumu,-0.15332999,34.82990001
+21489,Awach Health Centre,3,Basic Health Centre,public,Homa Bay,-0.44757,34.89305
+13491,Awasi Mission Health Center,3,Basic Health Centre,faith,Kisumu,-0.16043,35.07395
+23248,Awenasa Medical Clinic,2,Medical Clinic,private,Siaya,0.06051,34.2839319
+13492,Awendo Sub-County Hospital,4,Primary care hospitals,public,Migori,-0.89868,34.5346
+24851,Ayada Beach Medical Clinic,2,Medical Clinic,private,Siaya,-0.2301239,34.2169734
+26516,Ayucha Health Centre,2,Dispensary,public,Kisumu,-0.16738,35.05368
+27105,Ayweyo Health Centre,3,Basic Health Centre,public,Kisumu,-0.207038,34.972976
+28515,Bala Health Centre,2,Basic Health Centre,public,Homa Bay,-0.4448703,34.5299256
+13493,Bama Hospital,4,Primary care hospitals,private,Siaya,0.05668,34.29407
+13495,Bar Achuth Dispensary,2,Dispensary,public,Siaya,0.28968,34.17204
+13496,Bar Agulu Dispensary,2,Dispensary,public,Siaya,0.04205,34.3338
+23160,Bar Ober Medical Services,2,Medical Clinic,private,Siaya,0.305292,34.287428
+29056,Bar Owengo Dispensary,2,Dispensary,public,Siaya,0.202738,34.16535
+16785,Bar Sauri Health Centre,3,Basic Health Centre,public,Siaya,0.11125,34.52503
+18396,Barding Dispensary,2,Dispensary,public,Siaya,0.01281,34.32742
+25956,Barkorumba Health Centre,3,Basic Health Centre,public,Kisumu,-0.048391,34.756777
+23803,Bay Pharm OPD & Optic Clinic,2,Medical Clinic,private,Homa Bay,-0.52983,34.45561
+24316,Benec Medical Centre,2,Medical Clinic,private,Kisumu,-0.071491,34.730993
+32141,Benga Dispensary (migori),2,Dispensary,public,Migori,-1.039427,34.550443
+26205,Beril's GWP Medical centre,3,Medical Center,private,Homa Bay,-0.55652665,34.684258
+30528,Beth Medical Services,3,Medical Center,private,Kisii,-0.8933097,34.8789068
+22775,Bethlehem Home Hospital,4,Primary care hospitals,private,Kisumu,-0.35740004,34.94432
+25751,Bethsaida Medical Clinic,2,Medical Clinic,private,Kisii,-0.621202,34.754612
+13502,Bitare dispensary,2,Dispensary,public,Kisii,-0.7049,34.69538
+23742,Bliss GVS Health Care -Mega plaza,2,Medical Clinic,private,Kisumu,-0.1048,34.75255
+23507,Bliss GVS Health Care Limited-Siaya,2,Medical Clinic,private,Siaya,0.063213,34.288637
+23534,Bliss GVS Health Care,2,Medical Clinic,private,Kisumu,-0.10465,34.75331
+23372,BLISS GVS HEALTHCARE LIMITED BONDO,2,Medical Clinic,private,Siaya,-0.101231,34.129157
+24800,Bliss Health Care,2,Medical Clinic,private,Kisii,-0.657354,34.768425
+25028,Bliss Health Care Kisii 2,2,Medical Clinic,private,Kisii,-0.656764,34.763755
+25406,Bliss Healthcare (Nyamira),2,Medical Clinic,private,Nyamira,-0.5609868,34.9336064
+26491,Bliss Medical Centre Homabay,2,Medical Clinic,private,Homa Bay,-0.533827,34.456278
+25949,Bloom Surgical Centre,3,Medical Center,private,Kisumu,-0.109756,34.771305
+25161,Blossomvale Hope Nursing Home,3,Nursing Homes,private,Kisii,-0.607606,34.814636
+27621,Blue Ray Medical Clinic,2,Medical Clinic,private,Kisumu,-0.11728,34.78773
+29369,Bluepeak Medical Clinic,2,Medical Clinic,private,Kisumu,-0.04082,34.775175
+29896,Bobembe Health Centre,3,Basic Health Centre,public,Nyamira,-0.556277,34.909355
+13503,Bodi Health Centre,3,Basic Health Centre,public,Kisumu,-0.16328,34.51242
+30552,Bogeka Medical Clinic,2,Medical Clinic,private,Kisii,-0.614584,34.758883
+13504,Bogwendo Health Centre(Manga),3,Basic Health Centre,public,Nyamira,-0.64391,34.89357
+16974,Bokimai Dispensary,2,Dispensary,public,Kisii,-0.7327,34.65188
+25487,BOMA MEDICARE LIMITED,2,Medical Clinic,private,Migori,-1.06368,34.473335
+25744,Bomani Hospital,4,Primary care hospitals,private,Kisii,-0.7100259,34.6601566
+25597,Bombangi Dispensary,2,Dispensary,public,Nyamira,-0.5837096,34.94558655
+26199,Bombure Dispensary,2,Dispensary,public,Kisii,-0.7219202,34.677042
+13506,Bonde Dispensary,2,Dispensary,public,Kisumu,-0.31432,34.88627
+22974,Bonde Dispensary (Awendo),2,Dispensary,public,Migori,-0.90631,34.582244
+13507,Bondo County Referral Hospital,4,Primary care hospitals,public,Siaya,-0.09321,34.2745
+26351,KOREGE BONDO,2,Medical Clinic,private,Siaya,-0.09808,34.27062
+18097,Bondo University Clinic,2,Dispensary,public,Siaya,-0.0938,34.25786
+31463,Bondo Youth Wellness Centre,2,Dispensary,ngo,Siaya,-0.095457,34.27359
+26191,Bonyunyu prime Health Care Maternity and Nursing Home,3,Nursing and Maternity Home,private,Nyamira,-0.589986,35.020848
+13510,Borabu Nursing Home,3,Comprehensive Health Centre,private,Nyamira,-0.75647,35.0168
+13511,Borangi Health Centre,3,Basic Health Centre,public,Kisii,-0.86912,34.84983
+13512,Border Clinic,2,Medical Clinic,private,Migori,-1.23508,34.48347
+13514,Bosiango Health Centre,3,Basic Health Centre,public,Nyamira,-0.63996,34.95055
+13515,Bosongo Hospital,4,Primary care hospitals,private,Kisii,-0.66426,34.75456
+20112,Bouti Dispensary,2,Dispensary,public,Kisii,-0.664662,34.776032
+24366,Bozongo Medical Clinic,2,Medical Clinic,private,Kisii,-0.651718,34.770668
+17731,Brase Clinic and Eye Centre,2,Dispensary,faith,Migori,-1.10686,34.45543
+30690,Brian Jake Memorial Hospital,3,Secondary care hospitals,private,Migori,-0.968953,34.52586
+23893,Bridge Medical Clinic,2,Medical Clinic,private,Kisumu,-0.06102,34.78628
+28912,Brighton Medical Centre,3,Medical Center,private,Kisii,-0.8805926,34.7954434
+13517,Bugumbe Health Centre,3,Basic Health Centre,public,Migori,-1.17283,34.43824
+32272,Bukumburi Medical Clinic,2,Medical Clinic,private,Migori,-1.240468,34.478118
+13518,Bunde Health Centre,3,Dispensary,public,Kisumu,-0.21854,34.89962
+24983,BNM,3,Medical Center,private,Migori,-1.234562,34.483207
+31817,Bware Complex,3,Comprehensive Health Centre,private,Homa Bay,-0.5200015,34.7478222
+13519,Bware Health Center,3,Basic Health Centre,public,Migori,-1.00098,34.52704
+25669,Cape Of Good Hope Memoral Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.472193,34.06794
+26450,Care And Cure Doctors Plaza,3,Medical Center,private,Kisii,-0.659176,34.771769
+24483,Care And Cure Hospital,4,Primary care hospitals,private,Kisii,-0.654768,34.765969
+25081,Carlifonia Medical Centre,3,Medical Center,private,Homa Bay,-0.623661,34.502012
+29397,Carol Medical Clinic,2,Medical Clinic,private,Kisumu,-0.0905537,34.7856148
+23600,Carwash Community Clinic,2,Medical Clinic,private,Kisumu,-0.0799,34.7842
+13520,Central Clinic (Kisumu East),2,Medical Clinic,private,Kisumu,-0.127499,34.7252
+22651,Central Medical Clinic,2,Medical Clinic,private,Kisii,-0.65123,34.77345
+29067,Chala Health Services Limited,3,Medical Center,private,Homa Bay,-0.47168,34.33648
+24398,Chalbeat Medical Centre,3,Medical Center,private,Kisumu,-0.09879,34.84821
+31309,CHAMAKOWA HEALTH CENTRE,3,Basic Health Centre,public,Homa Bay,-0.4472628,34.2357335
+30066,Chashleedah Annex Medical Center,3,Medical Center,private,Nyamira,-0.68902,34.90236
+13521,Chemelil GOK Health Centre,2,Basic Health Centre,public,Kisumu,-0.10732,35.10848
+13522,Chemelil Sugar Health Centre,3,Medical Clinic,private,Kisumu,-0.15153,35.18239
+16267,Chemin Medical Clinic,2,Medical Clinic,private,Kisii,-0.87103,34.98993
+16869,Chepilat Medical Centre,2,Medical Clinic,private,Nyamira,-0.694528,35.05123
+13523,Chepngombe Health Centre,3,Basic Health Centre,public,Nyamira,-0.83926,35.00363
+20240,Cherwa Dispensary,2,Dispensary,public,Kisumu,-3.913514,39.47046
+18564,Chianda Dispensary (Rarieda),2,Dispensary,public,Siaya,-0.255973,34.352913
+13524,Chiga Sub County Hospital,2,Primary care hospitals,public,Kisumu,-0.09345,34.83829
+13526,Chinato Health Centre,3,Basic Health Centre,public,Migori,-1.28787,34.61433
+24104,Chiron Hospital,2,Primary care hospitals,private,Kisii,-0.654410732,34.77133
+31716,Christamarianne Mission Hospital Rongo Annex,2,Dispensary,faith,Migori,-0.749304,34.596571
+25365,Christella Care Centre,2,Medical Clinic,private,Kisumu,-0.087829,34.775625
+13528,Chulaimbo County Hospital,4,Primary care hospitals,public,Kisumu,-0.03785,34.63821
+13529,Chuowe Health centre,3,Basic Health Centre,public,Homa Bay,-0.32141,34.77078
+23660,Church of God in Christ Medical Centre,2,Medical Clinic,faith,Siaya,-0.13456,34.35612
+13530,Chuthber Health Centre,3,Basic Health Centre,public,Homa Bay,-0.39885,34.72371
+29154,Ciral Medical Centre- Rongo,2,Medical Clinic,private,Migori,-0.75701,34.58761
+29030,Clearview Specialist Medicare,2,Medical Clinic,private,Nyamira,-0.578548,34.9312
+24576,Community Aphalink Medical Centre,2,Medical Clinic,private,Homa Bay,-0.5297357,34.7458844
+27406,COPTIC CLINIC,2,Dispensary,faith,Siaya,0.183961,34.296896
+31191,Dago Health Centre,3,HEALTH CENTRE,public,Homa Bay,-0.622887,34.62165
+20377,Dago Jonyo Dispensary,2,Dispensary,public,Kisumu,-1.19177,36.78449
+22806,Dago Kokore,3,Basic Health Centre,public,Kisumu,-0.03285,34.73952
+27112,DALA MEDICAL CENTRE,3,Medical Center,private,Migori,-1.058121,34.475471
+24971,Dalcoo Medical Centre(Kisumu Central),3,Medical Center,private,Kisumu,-0.085728,34.778065
+24880,Danid Care Services,3,Nursing Homes,private,Kisumu,-0.078395,34.77725
+25690,Danya Medical Centre,3,Medical Center,private,Nyamira,-0.60676334,34.9628309
+25951,Daraja Medical centre-Annex,3,Medical Center,private,Kisii,-0.69261,34.77589
+13531,Daraja Medical Clinic,2,Medical Clinic,private,Kisii,-0.66129,34.76314
+30551,Daris Healthcare Centre,3,Medical Center,private,Migori,-1.0631249,34.4740842
+32003,Dawafront Health Care Services-Lolwe,3,Medical Center,private,Kisumu,-0.072063,34.78012
+25204,Dawafront Healthcare clinic,3,Medical Clinic,private,Kisumu,-0.07999,34.783349
+24401,Dawamea,2,Medical Clinic,private,Kisumu,-0.038693,34.760537
+24387,Dawamed Medical Clinic(Kondele),2,Medical Clinic,private,Kisumu,-0.079101,34.78342
+30930,Dede Harmony Medical Centre and Maternity,2,Medical Clinic,private,Migori,-0.819042,34.537752
+13532,Dede Health Centre,3,Basic Health Centre,public,Migori,-0.81437,34.5331
+31676,DELIGHT DENTAL LTD,2,Medical Clinic,private,Kisii,-0.676629,34.771483
+31578,Delight Optics LTD,2,Medical Clinic,private,Kisii,-0.676703,34.771465
+23962,Delta Medical migori,2,Medical Clinic,private,Migori,-1.066409,34.467492
+26711,Dencare Medical Care,2,Medical Clinic,private,Kisii,-0.86842,34.64932
+30718,Devlink Health Care,2,Medical Clinic,ngo,Homa Bay,-0.438784,34.222185
+19929,DICE Clinic Karungu,2,Medical Clinic,ngo,Migori,0.1204,36.72637
+19930,DICE Clinic Muhuru,2,Medical Clinic,ngo,Migori,-1.31156,36.75789
+31601,Dice Kisii Youth Wellness Centre,2,Medical Clinic,ngo,Kisii,-0.655743,34.769001
+13533,Dienya Health Centre,3,Basic Health Centre,public,Siaya,0.00154,34.40699
+16268,Diruma Dispensary,2,Dispensary,public,Migori,-0.84451,34.2828
+30989,Divine Sparkle Medical Centre,3,Medical Center,private,Homa Bay,-0.5750985,34.3697185
+24094,Dol Kodera Health Centre,3,Comprehensive Health Centre,public,Homa Bay,-0.572125,34.686205
+32106,Dolabs Medical Centre Limited,3,Medical Center,private,Kisii,-0.71953,34.71913
+28981,Domao Lifeline Medical Centre,3,Medical Center,private,Kisii,-0.730795,34.630502
+25517,Domiline Medical Centre,2,Medical Center,private,Kisii,-0.88645,34.6348
+24303,Down Town Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.5095664,34.7311934
+24077,Dr. Ayoma Ojwang Memoral Clinic,2,Medical Clinic,private,Homa Bay,-0.47573,34.28823
+28496,Dudu Health Centre,3,Basic Health Centre,public,Homa Bay,-0.4847,34.8711
+27637,Dwele Health Centre,3,Basic Health Centre,public,Homa Bay,-0.511973,34.297425
+30636,Eastlife Hospital Limited,3,Nursing Homes,private,Kisii,-0.8644578,34.76959
+23608,Ebenezer Health Care,2,Medical Clinic,private,Siaya,0.17784,34.167915
+25082,Ebenezer Medical Clinic Ndhiwa,2,Medical Clinic,private,Homa Bay,-0.76124114,34.3031281
+13536,Eberege Health Centre,3,Basic Health Centre,public,Kisii,-0.90612,34.69099
+13537,Ebiosi Dispensary,2,Dispensary,public,Kisii,-0.84897,34.87589
+16975,Eburi Dispensary,2,Dispensary,public,Kisii,-0.86503,34.62972
+13538,Egetonto Health Centre,3,Basic Health Centre,public,Kisii,-0.74327,34.70785
+19984,Egetuki GOK Dispensary,2,Dispensary,public,Kisii,2.433925,35.42779167
+13539,Egetuki Medical Clinic (Gucha),2,Medical Clinic,private,Kisii,-0.8318858,34.6856894
+28346,Ekerenyo Amani Health Centre,3,Medical Center,private,Nyamira,-0.533238,34.988346
+22732,Ekerongo Dispensary,2,Dispensary,public,Kisii,-0.94725,34.65741
+16422,Ekerubo Dispensary (Kisii South),2,Dispensary,public,Kisii,-0.70116,34.73971
+13541,Ekerubo Health Centre (Masaba South),3,Basic Health Centre,public,Kisii,-0.89771,34.94024
+22627,Ekiendege Dispensary,2,Dispensary,public,Kisii,-0.6880045,34.69563333
+23944,Emalia Community Health Center,3,Basic Health Centre,private,Migori,-1.23872,34.479845
+23196,Emenyenche Dispensary,2,Dispensary,public,Nyamira,-0.757934,35.014999
+24067,Emenyenche dispensary,2,Dispensary,public,Nyamira,-0.7053166666,35.005413333
+17272,Emeroka Dispensary,2,Dispensary,public,Kisii,-0.80833,34.90503
+13544,Endiba Health Centre,3,Basic Health Centre,public,Nyamira,-0.55994,34.96206
+24793,Enockhan Hospital,4,Primary care hospitals,private,Migori,-1.11356,34.62067
+17730,Ensakia Dispensary,2,Dispensary,public,Nyamira,-0.76956,35.04326
+27097,Ensoko Dispensary,2,Dispensary,public,Nyamira,-0.81147,35.01522
+13545,Entanda Health Centre,3,Basic Health Centre,public,Kisii,-0.56873,34.84354
+16424,Entanke Dispensary,2,Dispensary,public,Kisii,-0.6124,34.6743
+31528,Equity Afia Homabay Medical Center,3,Medical Center,private,Homa Bay,-0.524866,34.459161
+27720,Equity Afia Kisii Medical Centre,2,Medical Clinic,private,Kisii,-0.652122,34.77042
+32060,Equity Afia Medical Centre Migori,3,Basic Health Centre,ngo,Migori,-1.057149,34.489344
+30945,Equity Afia Medical Centre Siaya,3,Medical Center,private,Siaya,0.053996,34.275488
+31580,Equity Afia Nyamira,3,Medical Center,private,Nyamira,-0.561591,34.934598
+27558,"Equity Afia, Kisumu",2,Medical Clinic,private,Kisumu,-0.081929,34.775345
+13546,Eramba Health Centre,3,Basic Health Centre,public,Kisii,-0.546938,34.7811
+24103,Erick Mokua Eye Clinic,2,Medical Clinic,private,Kisii,-0.65132,34.77133
+13547,Eronge Health Centre,3,Basic Health Centre,faith,Nyamira,-0.84253,35.02923
+13548,Esani Sub-County Hospital,4,Primary care hospitals,public,Nyamira,-0.695329,34.9435
+13549,Esianyi Dispensary,2,Dispensary,public,Nyamira,-0.47118,34.94123
+13550,Etago Sub-County Hospital,4,Primary care hospitals,public,Kisii,-0.90237,34.6593
+13551,Etono Health Centre,3,Basic Health Centre,public,Nyamira,-0.51132,34.9543
+24802,Eturungi Dispensary,2,Dispensary,public,Nyamira,-0.630172,35.010877
+28389,Eurocity Medical Clinic,2,Medical Clinic,private,Kisumu,-0.12509,34.79108
+30344,Evaroc Medical Clinic,2,Medical Clinic,private,Kisumu,-0.10841,34.5522
+32284,Everheals Medical Centre,3,Basic Health Centre,private,Homa Bay,-0.59816,34.59097
+24940,Fairmont Hospital,4,Primary care hospitals,private,Kisumu,-0.084533,34.765837
+29824,Faith Model Medical Centre,3,Medical Center,private,Kisii,-0.81396519,34.868607
+13552,Family Health Options Kenya (FHOK) Dispensary,2,Medical Clinic,ngo,Kisumu,-0.10086,34.76096
+13553,Family Saver Medical centre,2,Medical Clinic,private,Nyamira,-0.53422,35.02673
+13554,Firmview Medical Clinic,2,Medical Clinic,private,Nyamira,-0.72589,34.92482
+31230,First choice Hospital,3,Nursing Homes,private,Homa Bay,-0.7522572,34.29928
+22635,Friends Kiamokama Dispensary,2,Dispensary,public,Kisii,-0.8143082,34.8662179
+17522,Future Life Community Nursing and Maternity Home,2,Nursing and Maternity Home,faith,Siaya,0.03721,34.287
+30176,G.K prison Health Centre (Rachuonyo North),3,Basic Health Centre,public,Homa Bay,-0.329913,34.63751045
+31600,G.K Prisons Kendege Dispensary,2,Dispensary,public,Migori,-1.177557,34.644352
+23520,Gabi Medical Clinic,2,Medical Clinic,private,Siaya,-0.0573737,34.0607491
+22492,GAENA,2,Medical Clinic,ngo,Homa Bay,-0.72412,34.37872
+13556,Gairoro Dispensary,2,Dispensary,public,Migori,-1.35283,34.71026
+29897,Gamba Nursing Home,3,Nursing Homes,private,Nyamira,-0.507855,34.883599
+27336,Gangu Dispensary,2,Dispensary,public,Siaya,0.095239,34.1998086
+18866,Gari Dispensary (nyakach),2,Dispensary,public,Kisumu,-0.380216,34.913943
+27322,Gatuta Dispensary,2,Dispensary,public,Nyamira,-0.665354,34.889468
+28381,Gedian Family Healthcare,2,Medical Clinic,private,Kisumu,-0.079522,34.784195
+25781,Gedmed Medical Center and Nursing Home Sega,3,Nursing and Maternity Home,private,Siaya,0.257789,34.222634
+13557,Gekano Health Centre (Manga),3,Basic Health Centre,faith,Nyamira,-0.67859,34.9098
+22633,Gekonge Dispensary,2,Dispensary,public,Kisii,-0.8671988,34.972256
+22907,Gemifa Medical Clinic,2,Medical Clinic,private,Siaya,0.059575,34.391914
+13558,Gesabakwa Health Centre,3,Basic Health Centre,public,Kisii,-0.89926,34.82809
+30912,Geseneno Dispensary,2,Dispensary,public,Nyamira,-0.5800001,34.9309184
+30343,Gesima Medical Centre,3,Medical Center,private,Nyamira,-0.711528,34.987717
+13559,Gesima Sub County Hospital,4,Primary care hospitals,public,Nyamira,-0.691942,34.9921
+29694,Gesoko Medical Clinic,2,Medical Clinic,private,Kisumu,-0.07846,34.776914
+13560,Gesuguri Dispensary,2,Dispensary,public,Kisii,-0.69106,34.73619
+13561,Gesure Dispensary (Bobasi),2,Dispensary,public,Kisii,-0.72992,34.7541
+13562,Gesure Health Centre (Manga),3,Basic Health Centre,public,Nyamira,-0.63587,34.86736
+13563,Gesusu (SDA) Dispensary,2,Dispensary,faith,Kisii,-0.86977,34.90661
+25957,Geta Health Centre,3,Basic Health Centre,public,Kisumu,-0.050057,34.693315
+26027,Geta Mocha Dispensary,2,Dispensary,public,Nyamira,-0.640008,34.960007
+13565,Getambwega Dispensary,2,Dispensary,public,Migori,-1.27715,34.58601
+13566,Getare Health Centre(Manga),3,Basic Health Centre,public,Nyamira,-0.6679,34.8046
+25521,Getembe Annex Frankstone Hospital,4,Primary care hospitals,private,Kisii,-0.687905,34.774352
+25027,Getembe Dispensary,2,Dispensary,public,Kisii,-0.651095,34.762967
+23594,Getembe Hospital Kenyara Medical Centre,4,Medical Center,private,Kisii,-0.57683,34.797917
+24221,Getende Nursing Home,3,Nursing Homes,private,Migori,-1.25856,34.65248
+26490,Geteni Dispensary,2,Dispensary,public,Nyamira,-0.73465,34.88386
+13568,Geteri Dispensary,2,Dispensary,public,Kisii,-0.8985797,34.9252499
+16281,Getiesi Health Centre,3,Basic Health Centre,public,Nyamira,-0.568012,34.8902
+25136,Getong'anya Dispensary,2,Dispensary,public,Migori,-1.1111,34.53263
+13569,Getongoroma Dispensary,2,Dispensary,public,Migori,-1.18309,34.41133
+30131,Getrude's Garden Children's Hospital-Kisumu,3,Medical Center,private,Kisumu,-0.0867724,34.7652607
+22748,GetWay Medical Services,2,Medical Clinic,private,Kisumu,-0.066164,34.728876
+18969,Geva Family Health Services,2,Medical Clinic,private,Kisumu,-0.116364,34.786922
+28903,Gifted Minds Medical Centre,2,Medical Clinic,private,Kisumu,-0.0790272,34.7724477
+31204,Giftland Medical Centre LTD,3,Medical Clinic,private,Nyamira,-0.585756,34.916607
+28505,Pedo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.5345717,34.446265
+22590,Gingo Health Centre,2,Basic Health Centre,public,Homa Bay,-0.4888233,34.1757267
+19916,Gionsaria Health Centre (Nyamache),3,Basic Health Centre,public,Kisii,0.06227,37.12193
+24691,Gionseri SDA Dispensary,2,Dispensary,faith,Kisii,-0.8638054,34.8033395
+16665,Girigiri Dispensary,2,Dispensary,public,Migori,-1.28704,34.68194
+13647,Gita Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.02782,34.79048
+13578,GK Prison Dispensary Health centre,3,HEALTH CENTRE,public,Homa Bay,-0.53018,34.46596
+13579,GK Prisons Dispensary (Kibos),2,Dispensary,public,Kisumu,-0.071763,34.8209
+24148,Gleashay Medical Clinic,2,Medical Clinic,private,Kisumu,-0.377567,34.852543
+19927,Global Providers International Clinic,2,Medical Clinic,ngo,Kisumu,-0.69198,38.40266
+13581,Gobei Health Centre,3,Comprehensive Health Centre,public,Siaya,-0.09021,34.2905
+28512,God Agak Health Centre,3,Basic Health Centre,public,Homa Bay,-0.5010001,34.8536
+28520,God Agulu,3,Basic Health Centre,public,Homa Bay,-0.543902,34.675892
+13583,God Kwer Dispensary,2,Dispensary,public,Migori,-1.05855,34.32138
+13584,Godber Health Centre,3,Basic Health Centre,public,Homa Bay,-0.5097,34.80266
+13585,Godbura Health Centre,3,Basic Health Centre,public,Homa Bay,-0.7223,34.08519
+13586,Gods Will Clinic,2,Medical Clinic,private,Kisumu,-0.127466,34.750616
+19907,Gogo Disp,2,Dispensary,public,Siaya,-4.03971,39.65826
+18264,GOK Prison Siaya,2,Dispensary,public,Siaya,0.05147,34.28706
+24830,Golden Heart Clinic,2,Medical Clinic,private,Homa Bay,-0.4247048,34.2051595
+21518,Gombe Dispensary,2,Dispensary,public,Siaya,-0.167713,34.231468
+25958,Gombe Kokulo Health Centre,3,Basic Health Centre,public,Kisumu,-0.092051,34.623872
+13587,Gongo Health Centre.,3,Basic Health Centre,public,Homa Bay,-0.52814,34.62109
+17516,Gongo Health Centre,3,Basic Health Centre,public,Siaya,0.05877,34.47773
+32107,Good Luck Medical Clinic,2,Medical Clinic,private,Kisumu,-0.155835,35.06585
+24904,Good Neighbour clinic,2,Medical Clinic,private,Kisumu,-0.098729,34.59791
+17747,Good Shepherd Ang'iya,2,Dispensary,faith,Homa Bay,-0.7341,34.52251
+13588,Got Agulu Sub-District Hospital,4,Primary care hospitals,public,Siaya,-0.0341,34.0248
+19928,Got Kachola Dispensary,2,Dispensary,public,Migori,-0.91777,34.4361
+18874,Got Kamondi Health Centre,3,Comprehensive Health Centre,public,Homa Bay,-0.42111,34.91194
+13589,Got Kojowi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.74146,34.26536
+13590,Got Matar Health Center,3,Comprehensive Health Centre,public,Siaya,-0.0309,34.1315
+24282,Got Orango Dispensary,2,Dispensary,public,Migori,-0.9370885,34.3335461
+18321,Got Osimbo Dispensary,2,Dispensary,public,Siaya,0.18499,34.304134
+28513,Got Rachar Health Center,3,Basic Health Centre,public,Homa Bay,-0.7673522,34.2220522
+17520,Got Regea Dispensary,2,Dispensary,public,Siaya,0.13501,34.46762
+21515,Got Winyo Dispensary,2,Dispensary,public,Siaya,-0.055081,34.264214
+13593,Gotichaki Health Centre,3,Basic Health Centre,public,Kisii,-0.77408,34.64925
+24018,Gramy Medical Clinic,2,Medical Clinic,private,Kisumu,-0.1032,34.75937
+24395,Grandmed Hospital,4,Primary care hospitals,private,Siaya,0.26665,34.225028
+27169,Granny Medical Clinic,2,Medical Clinic,private,Siaya,-0.161963,34.168172
+24673,Grays Medical Centre,2,Medical Clinic,private,Kisumu,-0.11657,34.78708
+27100,Greater Kadibo Medical,2,Medical Clinic,ngo,Kisumu,-0.20768,34.84712
+13594,Gucha Sub County Referral Hospital,4,Primary care hospitals,public,Kisii,-0.79631,34.72383
+13597,Gwitembe Health Centre,3,Basic Health Centre,public,Migori,-1.37063,34.71086
+31257,Hadel Medical,2,Medical Center,private,Kisumu,-0.104036,34.625039
+30892,Haim Healthcare Limited,3,Medical Center,private,Kisumu,-0.1042636,34.7478156
+23810,Hapex Manyatta Medical Centre Kisumu,2,Medical Clinic,private,Kisumu,-0.08364,34.78375
+21491,Harambee Health Centre,3,Basic Health Centre,public,Homa Bay,-0.48061,34.87606
+19908,Harmony Medical Clinic,2,Medical Clinic,private,Siaya,0.29499,35.867759
+25017,Hashi Medical Centre Limited (Migori),3,Medical Center,private,Migori,-1.065551,34.473818
+23201,Haven Hospital,4,Primary care hospitals,private,Siaya,-0.1011794,34.2781028
+24237,Hawi Family Hospital,4,HOSPITALS,private,Homa Bay,-0.5290604,34.7235456
+30003,"Hawi Medical Centre, Nyatoto",3,Medical Center,private,Homa Bay,-0.55662,34.27181
+29041,Healcare Hospital,4,Primary care hospitals,private,Homa Bay,-0.4184,35.00408
+26356,Healcrest Hospital,4,Primary care hospitals,private,Nyamira,-0.5713411,34.932966
+32212,Healthvue Hospital,2,Medical Clinic,private,Migori,-1.0687,34.46994
+31161,Healthwiz Medical Centre,2,Medical Center,private,Kisumu,-0.074186,34.78134
+30672,Helcobam medical Centre,3,Basic Health Centre,private,Nyamira,-0.564125,34.937268
+13603,Hema Hospital,4,Primary care hospitals,private,Kisii,-0.67496,34.77007
+25661,Heroes,3,Medical Center,private,Migori,-1.193311,34.617437
+18445,Hessed Clinic Masiro,2,Medical Clinic,private,Siaya,0.262245,34.26761
+17118,Holo Dispensary,2,Dispensary,public,Kisumu,-0.16982,35.10123
+27027,Holsoms Annex Keumbu,3,Medical Center,private,Kisii,-0.71783,34.8312
+22795,Holsoms Maternity & Nursing Home,3,Nursing and Maternity Home,private,Nyamira,-0.664631,34.845019
+17926,Homa Bay Community Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.53058,34.45572
+13608,Homa Bay County Teaching and Referral Hospital,4,Primary care hospitals,public,Homa Bay,-0.53325,34.46121
+13605,Homa Clinic,2,Medical Clinic,private,Homa Bay,-0.53108,34.45724
+13606,Homa Hills Health Centre,3,Basic Health Centre,public,Homa Bay,-0.35379,34.46833994
+13607,Homa Lime Health Centre,3,Basic Health Centre,public,Homa Bay,-0.43037,34.55277
+24216,Home Grown Medical Center,2,Medical Clinic,private,Kisumu,-0.13549,34.83342
+24388,Home Pearl Medical Clinic,2,Medical Clinic,private,Siaya,0.262352,34.224253
+26613,Homeland Community Medical Clinic,2,Medical Clinic,private,Kisumu,-0.0954,34.7841
+23633,HomeTown Dermacare Centre,2,Medical Clinic,private,Homa Bay,-0.52766,34.45605
+13609,Hongo Ogosa Health Centre,3,Basic Health Centre,public,Kisumu,-0.18603,34.89364
+16983,Hope Compassionate (ACK) Dispensary,2,Dispensary,faith,Homa Bay,-0.53423,34.46021
+24481,Hope For Widows and Children Foundation(Town Clinic),2,Medical Clinic,faith,Kisumu,-0.10029,34.75401
+29775,HOPE HARTSHILL CLINIC,3,Medical Center,private,Homa Bay,-0.52964,34.58811
+26910,Hopemot Nursing Home,3,Nursing Homes,private,Nyamira,-0.67182,34.99388
+27175,Hopes Uhanya Clinic,2,Medical Clinic,private,Siaya,-0.099678,34.061712
+23761,Hoplan Medical Center,2,Medical Clinic,private,Migori,-0.824215,34.606245
+30818,Hopps Kliniks Clinic,2,Medical Center,private,Homa Bay,-0.40511,34.77132
+30671,Horizon Maternity & Nursing Home Ting'a Ltd,3,Nursing and Maternity Home,private,Nyamira,-0.607694,34.890704
+29964,Hospital Santa Antonio,3,Medical Center,ngo,Migori,-0.88399,34.53976
+18720,House of Hope Medical Centre,2,Medical Clinic,private,Kisumu,-0.26418,34.98087
+19983,Hylax Clinic (Masaba North),2,Medical Clinic,private,Nyamira,1.77272,35.50045
+24059,Ibencho Advent Hope Medical Clinic,2,Medical Clinic,private,Kisii,-0.7949209,34.7250903
+27672,Idinesa Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.76624114,34.3031371
+30829,Igena Medical Clinic,2,Medical Clinic,private,Migori,-1.201936,34.61647
+13614,Igena-Itambe Dispensary,2,Dispensary,public,Nyamira,-0.63707,34.91642
+18340,Igorera Medical Clinic,2,Medical Clinic,private,Kisii,-0.90836,34.79625
+28622,Ikarango Dispensary,2,Dispensary,public,Kisii,-0.80706,34.88097
+32137,Ikerege Lifecare Medical Centre Ltd,3,Nursing Homes,private,Migori,-1.198472,34.556555
+23511,Ikerege Medical Center,2,Medical Center,private,Migori,-1.19649,34.55731
+13617,Ikonge Dispensary,2,Dispensary,public,Nyamira,-0.53604,35.02118
+22629,Ikorongo Dispensary,2,Dispensary,public,Kisii,-0.8839457,34.9976682
+32041,Imbo Community Medical Centre,3,MEDICAL CENTER,private,Homa Bay,-0.595382,34.532852
+28506,Imbo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.595421,34.534269
+31775,Imela Afya Medical Clinic,2,Medical Clinic,private,Migori,-0.979026,34.282396
+16663,Impact Healthcare Services,2,Medical Clinic,private,Kisumu,-0.0866149,34.766149
+24010,Impact Research and Development Organization-Tumaini Wellness Centre-Nyamira,2,Medical Clinic,ngo,Nyamira,-0.58483,34.93545
+18456,Impact Research-Tuungane (Nyando),2,Medical Clinic,ngo,Kisumu,-0.17373,34.92714
+27359,Innovation Eye Centre,3,Medical Center,private,Kisii,-0.673164,34.757036
+20539,Interfelk Medical Centre,2,Medical Clinic,private,Kisumu,-0.19006,37.67855
+20097,Inuka Nursing Home,3,Comprehensive Health Centre,private,Siaya,-0.7959224,34.69470055
+27167,Inungo Dispensary,2,Dispensary,public,Siaya,0.300591,34.332687
+13619,Iraha Dispensary,2,Dispensary,public,Migori,-1.15724,34.41549
+13621,Irondi Dispensary,2,Dispensary,public,Kisii,-0.786141,34.878746
+16425,Isamwera Dispensary,2,Dispensary,public,Kisii,-0.64629,34.7196
+20019,Isebania Prevention Centre,2,Medical Clinic,ngo,Migori,3.81124,34.7279
+13625,Isebania Sub County Hospital,4,HOSPITALS,public,Migori,-1.23602,34.48137
+13623,Isecha Sub-County Hospital,3,Primary care hospitals,public,Kisii,-0.57383,34.86413
+13624,Isibania Mission Health Centre,3,Basic Health Centre,faith,Migori,-1.22439,34.47823
+16879,Itembu Dispensary,2,Dispensary,public,Kisii,-0.92049,34.69432
+32295,Itibo Curecentre And Maternity Hospital Limited,3,Medical Center,private,Kisii,-0.7073,34.742295
+13627,Itibo Eramani Dispensary,2,Dispensary,public,Kisii,-0.9235708,34.867653
+13629,Itierio Maternity and Nursing Home,4,Primary care hospitals,private,Kisii,-0.67834,34.71455
+13630,Itumbe Dispensary,2,Dispensary,public,Kisii,-0.8027321,34.8093434
+13631,Iyabe sub county Hospital (Kisii South),4,Primary care hospitals,public,Kisii,-0.69344,34.67911
+24685,Jab Medical Center (Kenyenya),3,Medical Center,private,Kisii,-0.8821632,34.7544869
+25486,JABAH MEDICAL CENTRE,2,Medical Clinic,private,Migori,-1.01628,34.48139
+20503,Jaber Dispensary,2,Dispensary,public,Kisumu,-0.1341,35.21709
+30077,Jakes Nursing Home,3,Nursing Homes,private,Siaya,0.015152,34.21078
+18758,Jalsonga Medical Clinic,2,Medical Clinic,ngo,Siaya,0.06086,34.28486
+30451,Jambo Enterprise Clinic,2,Medical Clinic,ngo,Kisumu,-0.172905,34.90983
+22774,JAMII M C,2,Medical Clinic,private,Kisii,-0.770327,34.627161
+14115,Jamii Clinical Services Clinic,2,Medical Clinic,private,Siaya,0.06048,34.28555
+25592,Jamii Dental Clinic- Rongo,2,Medical Clinic,private,Migori,-0.75552,34.587645
+23799,Jamii Yadaa Medical Clinic,2,Medical Clinic,private,Siaya,0.093747,34.531708
+24582,Jamixy Medical Clinic,2,Medical Clinic,private,Nyamira,-0.665158,34.844517
+30256,Jar Dispensary,2,Dispensary,public,Siaya,-0.2011997,34.3402314
+13633,Jawabu (Community) Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.44757,34.89305
+24803,Jemo Medical Center,3,Medical Center,private,Nyamira,-0.763154,35.016643
+13634,Jera Dispensary,2,Dispensary,public,Siaya,0.2862,34.26382
+30729,Jerian Health Care,2,Medical Clinic,private,Homa Bay,-0.4217949,34.5983825
+27126,Jesmo Hospital,3,Medical Center,private,Kisii,-0.65293,34.75241
+13635,Jevros Clinic,2,Medical Clinic,private,Migori,-0.86167,34.56822
+24824,Jobefar Medical Centre,2,Medical Clinic,private,Kisumu,-0.112991,34.768645
+17677,Jodams Medical maternity Clinic (Kenyenya),2,Medical Clinic,private,Kisii,-0.886654,34.7377053
+26943,JohAtlas Medical & Dental Centre,3,Medical Center,private,Homa Bay,-0.531517,34.45775
+13636,Johpas Clinic,2,Medical Clinic,private,Siaya,-0.6256,34.62249
+30026,Jokwerin Community Nursing Home,3,Nursing Homes,private,Siaya,0.051405,34.41495
+30853,Joscure Medical Clinic,2,Medical Clinic,private,Migori,-1.113661,34.620902
+30444,Joshimo Medical Centre,3,Medical Center,private,Nyamira,-0.744687,34.967107
+24980,Joy Morangi Medical Centre,2,Medical Clinic,private,Nyamira,-0.627452,34.883185
+23410,Joy Paediatric Medical Center,2,Medical Clinic,private,Kisumu,-0.09792,34.76566
+31295,Joylight Hospital,4,Primary care hospitals,private,Kisii,-0.585901,34.7984
+32071,Joysha Maternity and Nursing Home,3,Nursing and Maternity Home,private,Nyamira,-0.643793,34.979779
+23729,Julia Huebner Medical Centre,2,Medical Clinic,private,Kisumu,-0.13848,35.085717
+17729,Junction Clinic,2,Medical Clinic,private,Siaya,-0.06117,34.16563
+26660,Juwfiah medical Centre,2,Medical Clinic,private,Kisii,-0.89302,34.7298
+31160,Kababa Medical Center,2,MEDICAL CLINIC,private,Siaya,0.201138,34.360527
+22988,KABONGO COMMUNITY HEALTH CENTRE,3,Basic Health Centre,public,Homa Bay,-0.657772,34.4242101
+17531,Kabura Uhuyi Dispensary,2,Dispensary,public,Siaya,0.13638,34.13259
+13639,Kabuto Dispensary,2,Dispensary,public,Migori,-0.9241,34.1703
+18876,Kachuth Health Center,3,Basic Health Centre,public,Homa Bay,-0.74496,34.30437
+13640,Kadem Tb & Leprosy Dispensary,2,Dispensary,faith,Migori,-1.00538,34.24691
+16769,Kadhola Health Center,3,Basic Health Centre,public,Homa Bay,-0.81123,34.28983
+16283,Kadinda Health Centre,3,Basic Health Centre,public,Kisumu,-0.24004,34.89063
+13643,Kager Dispensary,2,Medical Clinic,ngo,Homa Bay,-0.56097,34.53711
+25832,Kakrigu Health Centre,3,Basic Health Centre,public,Homa Bay,-0.416617,34.179171
+26563,Kamagak Health Centre,3,Basic Health Centre,public,Homa Bay,-0.4282428,34.6928665
+13649,Kamagambo SDA Dispenasry,2,Dispensary,faith,Migori,-0.73766,34.6234
+29042,Kamara Community Medical Centre,2,Medical Clinic,private,Homa Bay,-0.730784,34.3683738
+13650,Kamasengere Buda Baptist Health Centre,3,HEALTH CENTRE,faith,Homa Bay,-0.42124,34.14635
+17527,Kambare Dispensary,2,Dispensary,public,Siaya,-0.03225,34.4665
+24066,kambini dispensary,2,Dispensary,public,Nyamira,-0.69171166666,34.961966666
+29888,Kamser Seka Health Centre,3,Basic Health Centre,public,Homa Bay,-0.366975,34.6922179
+24006,Kamwanda medical clinic,2,Medical Clinic,private,Kisumu,-0.1722412,34.9147699
+18721,Kandaria Medical Centre,2,Medical Clinic,private,Kisumu,-0.33737,34.97995
+13652,Kandege Dispensary,2,Dispensary,public,Kisumu,-0.21452,35.3071
+13653,Kandiege Sub-District Hospital,4,Primary care hospitals,public,Homa Bay,-0.42939,34.55277
+22980,Kangeso Dispensary,2,Dispensary,public,Migori,-0.71103,34.54157
+20169,Kangir Health Centre,3,Basic Health Centre,public,Homa Bay,1.033161,34.994839
+29177,Kannika International LTD Hospital(Kisumu),4,Secondary care hospitals,private,Kisumu,-0.091001,34.760215
+13654,Kanyagwal Dispensary,2,Dispensary,public,Kisumu,-0.23887,34.8797
+29554,Kanyakwar Dispensary,2,Dispensary,public,Kisumu,-0.05273601,34.766996
+24069,Karantini Dispensary,2,Dispensary,public,Nyamira,-0.720192,34.949773
+13656,Karungu Sub-County Hospital,4,Primary care hospitals,public,Migori,-0.79535,34.1796
+17533,Karuoth Dispensary,2,Dispensary,public,Siaya,0.10758,34.28015
+20153,Kasewe Health Centre,2,Basic Health Centre,public,Homa Bay,-0.4489305,34.89305
+30988,Katito Medical Centre-Mbita,4,Medical Center,private,Homa Bay,-0.4290852,34.2082869
+28083,Katito Medical Clinic,2,MEDICAL CLINIC,private,Kisumu,-0.272333,34.971655
+18421,Katolo-Manyatta Dispensary,2,Dispensary,public,Kisumu,-0.22764,34.96644
+23479,Kawanga Health Center,3,Basic Health Centre,public,Homa Bay,-0.6658,34.4635
+13659,Kebaroti Dispensary,2,Dispensary,faith,Migori,-1.31874,34.62582
+13660,Kebirigo Mission Health Centre,3,Basic Health Centre,faith,Nyamira,-0.59578,34.96636
+27902,Kebirigo Nursing Home,3,Nursing Homes,private,Nyamira,-0.605397,34.961131
+17435,Keera Dispensary,2,Dispensary,public,Kisii,-0.60892,34.80754
+22634,Keeyani Dispensary,2,Dispensary,public,Kisii,-0.899285,34.94573
+27159,Keginga Dispensary,2,Dispensary,public,Nyamira,-0.80225,34.97363
+13662,Kegogi Health Centre,3,Basic Health Centre,public,Kisii,-0.54476,34.84187
+31599,Kegonga Medical Center,2,Medical Center,private,Migori,-1.262447,34.654257
+13663,Kegonga Sub County Hospital,4,Primary care hospitals,public,Migori,-1.25857,34.65273
+13665,Kehancha Nursing and Maternity Home,3,Basic Health Centre,private,Migori,-1.18202,34.62389
+13726,Kehancha Sub-County Hospital,4,HOSPITALS,public,Migori,-1.18026,34.62837
+20247,Kemakoba Dispensary,2,Dispensary,public,Migori,1.012866,35.003073
+13666,Kemera Dispensary (Manga),2,Dispensary,faith,Nyamira,-0.66495,34.8334
+24808,Kemera Medical Clinic,2,Medical Clinic,private,Nyamira,-0.66495,34.84291
+18301,Kemri Clinic,2,Medical Clinic,public,Kisumu,-0.0765,34.67583
+22379,Kemunchugu Dispensary,2,Dispensary,public,Nyamira,-0.46382,34.99949
+31409,Ken Kosele Medical Centre,3,Medical Center,private,Homa Bay,-0.4294513,34.6902932
+13667,Kendu Adventist Hospital,4,Primary care hospitals,faith,Homa Bay,-0.40151,34.66465
+13668,Kendu Sub-District Hospital,4,Primary care hospitals,public,Homa Bay,-0.37066,34.65042
+13669,Kengen Clinic,2,Dispensary,public,Kisumu,-0.33435,34.8521
+30194,Kensylus Medical Center,3,Medical Center,private,Homa Bay,-0.4449,34.9139
+13670,Kenya Acorn Project (Acorn) Health Centre,3,Medical Center,private,Homa Bay,-0.7179,34.34824
+13671,Kenyambi Health Centre,3,Basic Health Centre,public,Kisii,-0.83844,34.86165
+16980,Kenyambi Health Centre (Nyamira),3,Basic Health Centre,public,Nyamira,-0.57094,34.91408
+20141,Kenyenya Health Centre (Nyamira),3,Basic Health Centre,public,Nyamira,0.006722,36.32008
+17712,Kenyenya Medical Centre (Kenyenya),2,Medical Clinic,private,Kisii,-0.8865,34.73572
+16280,Kenyerere Health Centre (Nyamira),3,Basic Health Centre,public,Nyamira,-0.62097,34.97172
+19996,Kenyoro Dispensary,2,Dispensary,public,Kisii,3.005,35.2
+18336,Keragia Health Centre,3,Basic Health Centre,public,Kisii,-0.84389,34.75244
+17232,Kerobo Health Centre,3,Basic Health Centre,public,Nyamira,-0.49604,34.94223
+32164,Kerocure Specialist Medical Centre,3,Medical Center,private,Nyamira,-0.76761,34.95105
+16868,Kerumbe Dispensary,2,Dispensary,public,Nyamira,-0.50845,35.0398
+13680,KSDH,4,Primary care hospitals,public,Kisii,-0.73371,34.84724
+26428,Keyo Dispensary,2,Dispensary,public,Kisumu,-0.370797,34.948179
+13681,Kiagware Dispensary,2,Dispensary,public,Kisii,-0.8558,34.6798
+20294,Kiamanyomba dispensary,2,Dispensary,public,Nyamira,-0.463666,35.015999
+25814,Kiamwasi Dispensary,2,Dispensary,public,Kisii,-0.64813,34.763797
+16989,Kiang'inda Health Centre,3,Basic Health Centre,public,Nyamira,-0.65133,34.91948
+23198,Kianungu Dispensary(MANGA,2,Dispensary,public,Nyamira,-0.6351,34.9028
+13685,Kiaruta Dispensary,2,Dispensary,public,Kisii,-0.65647,34.73602
+13686,Kiasa Health Center,3,Basic Health Centre,public,Homa Bay,-0.75302,34.30196
+13687,Kibigori Health Centre,3,Basic Health Centre,public,Kisumu,-0.03911,35.18199
+13688,Kibogo Dispensary,2,Dispensary,public,Kisumu,-0.29259,35.01362
+13689,Kibos Sugar Research Dispensary,2,Dispensary,public,Kisumu,-0.03391,34.80346
+26975,Kibuogi Island Health Centre,3,Basic Health Centre,public,Homa Bay,-0.5326153,34.0863199
+21516,Kibuye Dispensary,2,Dispensary,public,Siaya,-0.137968,34.279665
+25752,Kichawa Health Center,2,Basic Health Centre,public,Homa Bay,-0.4201,34.6285
+18077,Kiembe Health Centre,2,Basic Health Centre,public,Homa Bay,-0.65355,34.13381
+28846,Kiendege Health Centre,3,Basic Health Centre,public,Nyamira,-0.700934,34.835746
+13691,Kigwa Health Centre,2,Basic Health Centre,public,Homa Bay,-0.67382,34.20986
+22190,Kilusi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.40412,34.8234
+26861,Kimali Medical Clinic,2,Medical Clinic,private,Siaya,0.063215,34.288639
+13693,Kimonge Health Centre,3,Basic Health Centre,public,Homa Bay,-0.51833,34.81161
+13913,Kinara Hospital,4,Primary care hospitals,private,Nyamira,-0.58083,34.93544
+13695,Kineni Dispensary,2,Dispensary,public,Nyamira,-0.80903,35.04953
+24279,Kings Nursing & Maternity Home,3,Nursing and Maternity Home,private,Migori,-1.032079,34.333381
+23384,Kinphil Medical Centre limited,2,Medical Clinic,private,Kisumu,-0.140713,34.593424
+19917,Kiobegi Dispensary (Bobasi),2,Dispensary,public,Kisii,-0.84424,34.79739
+27809,Kiobonyo Dispensary,2,Dispensary,public,Kisii,-0.529181,34.852708
+20113,Kioge Dispensary,2,Dispensary,public,Kisii,-0.244319,36.0088472
+26193,Kioge Dispensary (Nyamira North),2,Dispensary,public,Nyamira,-0.429728,35.02081
+13696,Kiogoro Sub County Hospital,4,HOSPITALS,public,Kisii,-0.72156,34.78186
+20292,Kiomara Dispensary,2,Dispensary,public,Nyamira,-0.455855,34.9695
+32072,Kioru Dispensary,2,Dispensary,public,Migori,-1.071727,34.359969
+22478,Kipasi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.513474,34.364342
+16269,Kipingi Dispensary,2,Dispensary,public,Migori,-0.850218,34.1449
+28758,Kirambo Health Centre,2,Basic Health Centre,public,Homa Bay,-0.478337,34.206576
+13700,Kisaku Health centre,2,Basic Health Centre,public,Homa Bay,-0.66163,34.10946
+13702,Kisii Campus Dispensary,2,Dispensary,public,Kisii,-0.69166,34.78242
+24215,Kisii Dental Centre,3,Medical Center,private,Kisii,-0.65171,34.77187
+25003,Kisii Family Medical Centre,2,Medical Clinic,private,Kisii,-0.657335,34.772542
+30590,Kisii Family Medical Centre Limited' Annex,3,MEDICAL CENTER,private,Kisii,-0.676595,34.739565
+30060,Kisii Specialist Hospital LTD,4,Primary care hospitals,private,Kisii,-0.659782,34.771319
+24721,Kisumu Comprehensive Medical Centre,2,Medical Clinic,private,Kisumu,-0.08258,34.7751
+13704,Kisumu County Hospital,4,Primary care hospitals,public,Kisumu,-0.10181,34.756
+24747,kisumu Dental Centre,2,Medical Clinic,private,Kisumu,-0.099962,34.750052
+17553,Kisumu International Airport Dispensary,2,Dispensary,public,Kisumu,-0.089225,34.72832
+19869,Police Lines Dispensary(Kisumu),2,Dispensary,public,Kisumu,-0.100856423,34.7609521
+29418,Kisumu Smiles Gentle Care,2,Medical Clinic,private,Kisumu,-0.09811,34.762517
+22354,Kisumu Specialist Hospital,4,Primary care hospitals,private,Kisumu,-0.030113,34.75517
+13705,Kitare Health Centre,3,Basic Health Centre,public,Homa Bay,-0.506,34.33066
+28484,Kitaru Dispensary,2,Dispensary,public,Nyamira,-0.615853,35.037696
+22986,Kitbul Dispensary,2,Dispensary,public,Migori,-1.099322,34.437618
+17341,Kitere Health Centre,2,Basic Health Centre,public,Migori,-0.8333333,34.5912452
+13706,Kituka Dispensary,2,Dispensary,public,Migori,-0.96724,34.22604
+13772,Marani District Hospital,4,Primary care hospitals,public,Kisii,-0.57824,34.79825
+13707,Kiwa Island Health Centre,2,Basic Health Centre,public,Homa Bay,-0.7513,34.03312
+13637,K- Met Clinic,2,Medical Clinic,ngo,Kisumu,-0.1164,34.7871
+17554,K-MET Corkran Medical Clinic,2,Medical Clinic,ngo,Kisumu,-0.08296,34.76724
+25959,Kmtc Clinic-Kisumu Campus,2,Medical Clinic,public,Kisumu,-0.0855594,34.7745408
+20241,Kobodo Health Center,3,Basic Health Centre,public,Homa Bay,-0.258514,37.639826
+20134,Kochola Dispensary,2,Dispensary,public,Migori,-0.0172252,37.7682219
+24769,Kocholla Medical Centre,2,Medical Clinic,private,Homa Bay,-0.40905749,34.78946484
+29887,Kodondi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.3933702,34.5854124
+29886,Kodum Dispensary,2,Dispensary,public,Kisumu,-0.324735,34.974773
+32061,Koduogo Dispensary,2,Dispensary,public,Migori,-0.856034,34.499101
+19861,Koduogo Health Centre,3,Basic Health Centre,public,Homa Bay,-1.06663,37.0522
+20531,Koduol Reru Dispensary,2,Dispensary,public,Kisumu,-0.587605,35.19305
+13710,Kogelo Dispensary,2,Dispensary,public,Siaya,0.00716,34.3448
+24463,Kogoya Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.475847,34.840191
+13711,Kogweno Oriang' Dispensary,3,Basic Health Centre,public,Homa Bay,-0.39146,34.63092
+24351,Kojwach Medical Centre,2,Medical Clinic,private,Homa Bay,-0.475797,34.855855
+26174,Kokuro Dispensary,2,Dispensary,public,Migori,-0.897731,34.5341
+17172,Kolenyo Health Centre,3,Basic Health Centre,public,Kisumu,-0.09446,34.47192
+17038,Koloo Dispensary,2,Dispensary,public,Migori,-0.89747,34.44764
+13642,Kolunga Health Centre,2,Basic Health Centre,public,Homa Bay,-0.45775,34.27647
+31980,Koluoch Health Centre,3,Basic Health Centre,public,Kisumu,-0.17567,34.943991
+17344,Kolwal Dispensary,2,Dispensary,public,Migori,-0.9873,34.50659
+16270,Kombato Dispensary,2,Dispensary,public,Migori,-0.97484,34.33921
+13714,Kombewa County Referral Hospital,4,Primary care hospitals,public,Kisumu,-0.10345,34.51792
+20347,Kome health Center,3,Basic Health Centre,public,Homa Bay,0.643364,34.412235
+13716,Komosoko Dispensary,2,Dispensary,public,Migori,-1.20915,34.44429
+13717,Komotobo Mission Health Centre,3,Basic Health Centre,faith,Migori,-1.28176,34.61941
+26799,Konya Community Dispensary,2,Dispensary,public,Siaya,0.288884,34.369734
+13718,Kopanga Dispensary (CHAK),2,Dispensary,faith,Migori,-1.13742,34.29808
+22985,Kopanga Dispensary (GOK),2,Dispensary,public,Migori,-1.136408,34.300901
+18050,Kopiata Beach Dispensary (Rarieda),2,Dispensary,public,Siaya,-0.31889,34.37009
+25175,Koringo Dispensary,2,Dispensary,public,Migori,-0.894535,34.358728
+28497,Korowe Highway Medical Centre,3,Medical Clinic,private,Kisumu,-0.17015,34.8801
+17110,Koru Dispensary,2,Dispensary,public,Kisumu,-0.1807,35.26685
+13719,Koru Mission Health Centre,3,Basic Health Centre,faith,Kisumu,-0.18582,35.27415
+13720,Korwenje Dispensary,2,Dispensary,public,Kisumu,-0.04739,34.49191
+13721,Kosele Health Centre,3,Basic Health Centre,public,Homa Bay,-0.42044,34.68755
+32139,Kotedo Dispensary,2,Dispensary,public,Migori,-0.98252,34.527163
+22747,kotiende Nursing and Maternity Home,2,Nursing Homes,private,Homa Bay,-0.80809,34.37884
+32076,Koyar Dispensary,2,Dispensary,public,Migori,-0.96526,34.61881
+18531,Koywech Health Centre,3,Basic Health Centre,public,Homa Bay,-0.44755,34.72799
+18076,Kuge Health Centre,3,Basic Health Centre,public,Homa Bay,-0.49377,34.36375
+13723,Kugitimo Health Centre,3,Basic Health Centre,public,Migori,-1.23461,34.68991
+13725,Kunya Dispensary,2,Dispensary,public,Siaya,-0.28581,34.39937
+17171,Kuoyo Kaila Health Centre,3,Basic Health Centre,public,Kisumu,-0.08858,34.56683
+29349,Kuria West Family Hospital,3,Medical Center,private,Migori,-1.1588531,34.442637
+31581,Kuura Dispensary,2,Dispensary,public,Nyamira,-0.640494,34.93745
+13728,Kwamo Health Center,3,Basic Health Centre,public,Homa Bay,-0.71297,34.30875
+29926,Kwoyo Dispensary,2,Dispensary,public,Homa Bay,-0.5176537,34.6978125
+13729,Kwoyo Kodalo Dispensary,2,Dispensary,public,Migori,-0.7673,34.55948
+20228,Ladopharma Medical Center,2,Medical Clinic,private,Migori,-0.2184894,37.6843582
+18898,Ladopharma Medical Centre,2,Medical Clinic,private,Migori,-1.07003,34.46935
+24939,Ladopharma Medical Centre-Masara LTD,3,Medical Center,private,Migori,-1.025787,34.330494
+24938,Ladopharma Nursing Home Ltd-Rongo,3,Nursing and Maternity Home,private,Migori,-0.75952,34.59888
+22543,Lake Kanyaboli Community Dispensary,2,Dispensary,public,Siaya,0.04775,34.192027
+13731,Lambwe Health Centre,3,Basic Health Centre,public,Homa Bay,-0.55591,34.32535
+26231,Lamheal Maternity & Nursing Home,2,Nursing and Maternity Home,private,Nyamira,-0.69057,35.06257
+18250,Langi Kawino Dispensary,2,Dispensary,public,Kisumu,-0.10116,34.57652
+25260,Langi Kodera DISPENSARY,3,Basic Health Centre,public,Homa Bay,-0.6126612,34.4242201
+28495,Leal Community Clinic,2,Medical Clinic,private,Kisumu,-0.129029,34.623374
+27632,Ledinah Community Medical Centre,2,Medical Clinic,private,Homa Bay,-0.60054,34.48459
+24705,Lee Lahm Medical Centre,3,Medical Center,ngo,Siaya,-0.1021487,34.2756724
+20384,LELA Dispensary,2,Dispensary,public,Migori,-0.520641,36.491278
+27412,Lela Dispensary,2,Dispensary,public,Siaya,0.067662,34.430654
+27415,Lela Health Centre,3,Basic Health Centre,public,Kisumu,-0.17444,34.89402
+31203,Lemi Medical Center,3,NURSING HOME,private,Migori,-1.199475,34.617032
+27726,Lenax Medical Clinic,2,Medical Clinic,private,Nyamira,-0.566989,34.910541
+29898,lenmek healthcare Annex Magenche,3,Nursing Homes,private,Kisii,-0.9494099,34.7238449
+17525,Lidha Dispensary,2,Dispensary,public,Siaya,0.000222,34.455334
+17439,Lieta Health Centre (Rarieda),3,Basic Health Centre,public,Siaya,-0.28374,34.32313
+26889,LifeCare Hospital Migori,4,Primary care hospitals,private,Migori,-1.07163,34.468741
+29942,Lifenest Community Medical Centre,3,Medical Center,private,Homa Bay,-0.4031,34.7556
+25244,Lifescope Medical Center,2,Medical Clinic,private,Migori,-1.06416,34.47555
+18320,Ligala Dispensary,2,Dispensary,public,Siaya,0.25758,34.25057
+13735,Ligega Health Centre,3,Basic Health Centre,public,Siaya,0.201545,34.250515
+31520,Ligega Medical Centre,2,Medical Clinic,private,Siaya,0.21234,34.266062
+17512,Lihanda Health Centre,3,Basic Health Centre,ngo,Siaya,0.0404,34.50559
+30763,Lilibo Medical Clinic,2,Medical Clinic,private,Kisumu,-0.0893686,34.7822066
+25178,Linamo Health Clinic,2,Medical Clinic,private,Homa Bay,-0.7083395,34.3963773
+21431,Linda Linda Jamii Clinic,2,Medical Clinic,private,Siaya,-0.200431,34.338079
+25739,Linda Jamii Healthcare LTD,2,Medical Clinic,private,Siaya,0.13204997,34.2809264
+27898,Lion of Judah Medical Centre,2,Medical Center,private,Migori,-1.070217,34.578074
+31573,Lisa Hospital Limited,4,Primary care hospitals,ngo,Kisumu,-0.15407,34.85955
+23712,Lisana Dispensary,2,Dispensary,public,Kisumu,-0.29117667,34.963055
+22476,Litare Health Centre,3,Basic Health Centre,public,Homa Bay,-0.419402,34.142067
+23885,Little Balm Medical Centre,2,Medical Clinic,private,Kisumu,-0.09958,34.76805
+16662,Lvct Health-Tivoli,2,Medical Clinic,ngo,Kisumu,-0.0996207,34.7632
+24254,Lobe Medical clinic,2,Medical Clinic,private,Homa Bay,-0.4705621,34.853587
+16875,Lombi Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.48668,34.80982
+30820,Lopez Medicare Center,3,Nursing and Maternity Home,private,Kisii,-0.6736491,34.7069027
+32267,Louz Health Care,2,Medical Clinic,private,Homa Bay,-0.4986606,34.744637
+13736,Luciel Dispensary,2,Dispensary,faith,Migori,-0.83264,34.1949
+23661,Lumumba Health Unit,2,Medical Clinic,private,Siaya,-0.29196,34.38482
+13738,Lumumba Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.09968,34.76599
+29059,Lur Dispensary,2,Dispensary,public,Siaya,0.241041,34.28277
+24973,Luthehe Dispensary,2,Dispensary,public,Siaya,0.286631,34.388315
+31483,Luverne Memoral Medical Center,3,Medical Center,private,Kisii,-0.8598,34.94012
+18897,LVCT Dice Clinic Migori,2,Medical Clinic,ngo,Migori,-1.06028,34.47687
+24200,Lvct Health-Manyatta Dice,2,Medical Clinic,ngo,Kisumu,-0.08674,34.77815
+13740,Lwala Community Hospital,4,Primary care hospitals,ngo,Migori,-0.6779,34.60887
+17174,Lwala Kadawa Health Centre,3,Basic Health Centre,public,Kisumu,-0.08013,34.62185
+20385,Lwala Nyarago Dispensary,2,Dispensary,public,Migori,-3.969828,39.73927
+16770,Lwanda Awiti Health Center,3,Basic Health Centre,public,Homa Bay,-0.7964,34.27632
+13741,Lwanda Dispensary,2,Dispensary,public,Migori,-0.872471,34.196711
+20285,Lwanda kobita Health Center,3,Basic Health Centre,public,Homa Bay,-1.262383,36.902582
+29058,Lwero Dispensary,2,Dispensary,public,Siaya,0.236032,34.18797
+29299,Lyndah-Care Medical Centre,2,Basic Health Centre,private,Homa Bay,-0.5216285,34.6620532
+30994,Lyptus Health Care,2,Medical Clinic,private,Homa Bay,-0.530426,34.458452
+27025,Maaygo Railways,2,Dispensary,ngo,Kisumu,-0.10439,34.748732
+19746,Mabariri Medical Centre,2,Medical Clinic,private,Nyamira,-0.51302,34.9361
+24287,Mabera Maternity & Nu,3,Nursing and Maternity Home,private,Migori,-1.1708,34.44092
+13744,Macalder Mission Dispensary,2,Dispensary,faith,Migori,-0.97071,34.2886
+13745,Macalder Sub-County Hospital,4,Primary care hospitals,public,Migori,-0.96628,34.28826
+13746,Machururiati Dispensary,2,Dispensary,public,Nyamira,-0.70034,34.93203
+29493,Maclyn Healthcare Services and Pharma,2,Medical Clinic,private,Kisumu,-0.127557,34.757076
+31349,Macoguna Care Centre,2,Medical Clinic,private,Migori,-1.063864,34.4731422
+13747,Madiany Sub County Hospital,4,Primary care hospitals,public,Siaya,-0.28396,34.32304
+28099,Magdak Maternity and Nursing Home,3,Nursing and Maternity Home,private,Migori,-0.75447,34.59812
+32136,Magena View care Medical Centre,3,Medical Center,private,Kisii,-0.91534,34.79606
+18430,Magina Health Center,3,Basic Health Centre,public,Kisumu,-0.21349,34.93507
+13751,Magina Health Centre,3,Basic Health Centre,public,Homa Bay,-0.69821,34.51851
+27933,Mago Dispensary,2,Dispensary,public,Siaya,-0.05724,34.17137801
+17134,Magombo Community Dispensary (Manga),2,Dispensary,public,Nyamira,-0.67134,34.91361
+13752,Magombo Health Centre,3,Basic Health Centre,public,Nyamira,-0.681396,34.9535
+13753,Magunga Level IV Hospital,4,Primary care hospitals,public,Homa Bay,-0.68872,34.14833
+13755,Magwagwa (SDA) Dispensary,2,Dispensary,faith,Nyamira,-0.47202,35.0226
+13756,Magwagwa Health Centre,3,Basic Health Centre,public,Nyamira,-0.49025,35.01385
+30848,Magwaland Healthcare Nursing Home,3,Nursing Homes,private,Nyamira,-0.4857268,35.0223897
+13757,Mahaya Health Centre (Rarieda),3,Comprehensive Health Centre,public,Siaya,-0.16223,34.34066
+23137,Mainland Relief Hospital,4,Primary care hospitals,private,Siaya,-0.1000567,34.2762817
+22465,Maji Mazuri Dispensary (Bobasi),2,Dispensary,public,Kisii,-0.847683,34.843932
+13758,Makararangwe Dispensary,2,Dispensary,public,Migori,-1.33429,34.656085
+13759,Makindu Dispensary,2,Dispensary,public,Kisumu,-0.10408,35.12573
+19858,Makongeni L4,4,HOSPITALS,public,Homa Bay,-0.53,34.5
+13761,Malela Level 4 Hospital,4,HOSPITALS,public,Homa Bay,-0.58486,34.39193
+20013,Maliera SDA Dispensary,2,Dispensary,faith,Siaya,3.23637,35.65725
+20379,Malongo Health Centre,2,Basic Health Centre,public,Homa Bay,-1.38168,36.93978
+27798,Malunga Dispensary,2,Dispensary,public,Siaya,0.068225,34.394448
+27680,Mama Abigael Smart Clinic,2,Medical Clinic,private,Migori,-1.099453,34.393986
+18912,Mama Anns Odede Community Health Centre,3,Comprehensive Health Centre,private,Siaya,-0.2055142,34.287236
+32172,Mama Birita Hospital Limited,4,Primary care hospitals,private,Kisii,-0.65243,34.74911
+13762,Mama Caro Clinic,2,Medical Clinic,private,Migori,-1.18054,34.62693
+13763,Mama Fridah Clinic,2,Medical Clinic,private,Migori,-1.13186,34.4717
+31523,Mama Gladys Community Medical Centre,2,Medical Clinic,private,Siaya,-0.221513,34.335367
+13765,Mama Maria Clinic,2,Dispensary,faith,Migori,-0.994371,34.09834
+20012,Mama Nursing Home,2,Medical Clinic,private,Migori,3.68356,35.89542
+17121,Mama Plister Blair Health Centre,3,Medical Clinic,private,Kisumu,-0.12894,34.96551
+22695,MAMAS NURSING HOME,3,Basic Health Centre,ngo,Homa Bay,-0.82454,34.38542
+28942,Mamo Hospital,3,Medical Center,private,Migori,-1.210484,34.468095
+13767,Manga Getobo Clinic,2,Medical Clinic,private,Nyamira,-0.634723,34.8366
+13766,Manga Sub County Hospital,4,Primary care hospitals,public,Nyamira,-0.612603,34.835672
+30455,MANOTI TUMAINI MEDICAL CENTRE,3,Medical Center,private,Migori,-1.038246,34.589437
+13769,Manyatta (SDA) Dispensary,2,Dispensary,faith,Homa Bay,-0.50578,34.61985
+20512,Manyatta Community Medical Clinic,2,Medical Clinic,private,Kisumu,-0.09366,34.78063
+25179,MANYATTA COMMUNITY NURSING HOME- NDHIWA,3,Nursing Homes,ngo,Homa Bay,-0.6757418,34.4144502
+23092,Manyonge,2,Dispensary,public,Siaya,-0.094737,34.293363
+13771,Manyuanda Health Centre (Rarieda),3,Basic Health Centre,public,Siaya,-0.25252,34.27609
+26863,Maraba Mosobeti Medical Centre (Kenyenya),2,Medical Clinic,private,Kisii,-0.908551,34.7210659
+22839,Marble Healthcare limited,4,Primary care hospitals,private,Kisii,-0.68613,34.699477
+30821,Maredics Health Care Centre,3,MEDICAL CENTER,private,Kisii,-0.89546,34.9647
+32087,Mariba Dispensary,2,Dispensary,public,Migori,-1.004227,34.204683
+13776,Marie Stopes Nursing Home (Kisumu),3,Comprehensive Health Centre,ngo,Kisumu,-0.0878,34.77025
+13777,Marindi Sub County Referral Hospital,4,Primary care hospitals,public,Homa Bay,-0.65262,34.52024
+13778,Mariwa Health Centre,3,Basic Health Centre,public,Migori,-0.9721,34.5744
+24571,Maroatora Nursing Home,3,Nursing Homes,private,Migori,-1.31061,34.69734
+31572,Marpe Medicentre,3,Basic Health Centre,private,Kisumu,-0.183723,34.91656
+24437,Maryland Medical Centre,2,Medical Clinic,private,Kisii,-0.651381,34.770757
+24785,Maryrosa Health,2,Medical Clinic,private,Siaya,0.05109,34.4167
+13779,Masaba Health Centre,3,Basic Health Centre,public,Migori,-1.11711,34.53263
+18414,Masaba Hospital Kisumu,4,Primary care hospitals,private,Kisumu,-0.03925,34.62876
+13678,Masaba Sub-County Hospital,4,Primary care hospitals,public,Nyamira,-0.763271,34.9482
+29762,Masaka Dispensary,2,Dispensary,public,Kisumu,-0.145137,35.042928
+13780,Masala Dispensary,2,Dispensary,public,Siaya,-0.20811,34.29273
+24708,Masala Healthcare Services Ltd,3,Medical Center,private,Kisumu,-0.1013948,34.7530315
+26800,Masasia Dispensary,2,Dispensary,public,Siaya,0.225881,34.268033
+26959,Masco Nursing Home,3,Nursing Homes,private,Migori,-1.032441,34.349252
+13781,Maseno Mission Hospital,4,Primary care hospitals,faith,Kisumu,-0.00026,34.61169
+13782,Maseno University Health centre,3,Basic Health Centre,public,Kisumu,-0.00152,34.6107
+17111,Mashambani Health Centre,3,Basic Health Centre,public,Kisumu,-0.08145,35.15148
+13783,Masimba Sub-County Hospital,4,Primary care hospitals,public,Kisii,-0.86074,34.94024
+21529,Masinya Dispensary,2,Dispensary,public,Siaya,-0.063152,34.330288
+27947,Masita Dispensary,2,Dispensary,public,Siaya,-0.06587,34.236809
+17518,Masogo Dispensary (Gem),2,Dispensary,public,Siaya,0.081389,34.455354
+13785,Masogo Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.09843,35.00522
+13786,Masongo Dispensary,2,Dispensary,public,Kisii,-0.71171,34.74908
+30808,Matababu Foundation Hospital,4,Comprehensive Teaching & Tertiary Referral Hospital,ngo,Siaya,0.205848,34.178769
+13787,Matangwe Community Health Centre,3,Medical Clinic,private,Siaya,-0.153782,34.289877
+13788,Matare SDA Dispensary,2,Dispensary,faith,Migori,-1.31816,34.67489
+13789,Matata Nursing Hospital,4,Primary care hospitals,faith,Homa Bay,-0.50385,34.73827
+28807,MATERA DISPENSARY,2,Dispensary,public,Siaya,-0.247667,34.378378
+22383,Matibabu Ugunja Clinic,2,Medical Clinic,ngo,Siaya,0.177658,34.298912
+17529,Matibabu Ukwala Clinic,2,Medical Clinic,private,Siaya,0.20658,34.17871
+23837,Mativas Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.4854324,34.815324
+13790,Matongo HC,2,Basic Health Centre,public,Kisii,-0.62132,34.72134
+13791,Matongo Health Centre,3,Basic Health Centre,faith,Nyamira,-0.44082,35.021141
+13792,Matongo Medical Clinic,2,Medical Clinic,private,Kisii,-0.6213,34.7213
+13793,Matoso Health Clinic,2,Medical Clinic,ngo,Migori,-0.97685,34.13299
+13794,Matutu Dispensary,2,Dispensary,faith,Nyamira,-0.73688,35.0272
+30221,Mavens Healthcare Limited,3,Medical Center,private,Homa Bay,-0.5230765,34.2608029
+13796,Mawere Dispensary,2,Dispensary,public,Siaya,-0.0465499,34.3443
+28481,Maxcure Hospitals Limited-Kisumu,4,Secondary care hospitals,private,Kisumu,-0.1051,34.7712
+20199,Mbaka Oromo Health Centre,3,Basic Health Centre,public,Kisumu,0.709981,34.748691
+21517,Mbeka Dispensary,2,Dispensary,public,Siaya,-0.113488,34.188548
+29027,Mbita Kalando Health Centre,3,Basic Health Centre,public,Homa Bay,-0.4869159,34.6868605
+29060,Mdondo Dispensary,2,Dispensary,public,Siaya,0.12391299,34.107309
+13800,Mecheo Dispensary,2,Dispensary,public,Nyamira,-0.81798,34.98372
+17690,Med 25 International Kenya,2,Basic Health Centre,private,Homa Bay,-0.45363,34.23853
+25685,Medafya Healthcare Limited,3,Medical Center,private,Kisumu,-0.09926,34.76265
+26192,Meddheal Hospital Maternity and Nursing Home,3,Nursing and Maternity Home,private,Nyamira,-0.5381,35.025155
+24286,Medforce Medical Centre,2,Medical Clinic,private,Migori,-1.0624365,34.47150765
+23093,Medical Spiral,2,Medical Clinic,private,Siaya,-0.087033,34.275777
+13801,Medicare Medical Clinic (Manga),2,Medical Clinic,private,Nyamira,-0.65539,34.87804
+23222,Medicross Clinic,2,Medical Clinic,private,Kisumu,-0.1057,34.75302
+23223,Medicross Clinic Megacity,2,Medical Clinic,private,Kisumu,-0.1015,34.7708
+23836,Medicross Clinic.,2,Medical Clinic,ngo,Kisumu,-0.1700544,34.877443
+25454,Mediforte Hospital Limited,4,Primary care hospitals,ngo,Kisii,-0.6567768,34.769538
+23607,Medijav Medical Services,2,Medical Clinic,private,Siaya,-0.15275,34.3764213
+24606,Medileads Laboratories &Clinic,2,Medical Clinic,private,Kisumu,-0.10078,34.75128
+24440,Medirel Medical Centre,2,Medical Clinic,private,Kisumu,-0.07396,34.781231
+31082,Medscale Medical Centre,3,Medical Center,private,Kisii,-0.88416,34.634872
+26489,Medstop Healthcare Kenya (Ikonge),3,Nursing and Maternity Home,ngo,Nyamira,-0.531272,35.026911
+25827,Medstops Healthcare Kenya,3,Nursing and Maternity Home,private,Nyamira,-0.7712,34.94503
+29068,Medtrina Hospital,4,Primary care hospitals,private,Homa Bay,-0.48691,34.53783
+18290,Melkasons Clinic,2,Medical Clinic,private,Kisumu,-0.10864,34.52487
+29350,Mellyvan Hospital,3,Medical Center,private,Migori,-1.116627,34.521126
+30502,Memorata Medical Centre LTD,3,Medical Center,private,Nyamira,-0.603125,34.957752
+27019,Mercy Advent Medical Centre,2,Medical Center,private,Homa Bay,-0.35494,34.75608
+13802,Metaburo Health Centre,3,Basic Health Centre,faith,Kisii,-0.90102,34.648
+20200,Metropolitan Medical Clinic - Kehancha,2,Medical Clinic,private,Migori,-2.489645,38.098096
+29344,Mfangano Central Adventies Mission,2,Medical Clinic,private,Homa Bay,-0.457465,34.05906166
+22371,Mfangano Community Health Centre,3,Medical Clinic,ngo,Homa Bay,-0.473192,34.06804
+17342,Midida Dispensary,2,Dispensary,public,Migori,-0.92791,34.36881
+31521,Midigo Medical Clinic (Rarieda),2,Medical Clinic,private,Siaya,-0.269527,34.363686
+28557,Midland Health Centre,3,Basic Health Centre,public,Homa Bay,-0.54081101,34.754272
+13804,Midoti Dispensary,2,Dispensary,public,Migori,-1.06012,34.49284
+21487,Migere Dispensary,2,Dispensary,public,Kisumu,-0.110731,35.10164
+24341,Migingo Island Clinic,2,Medical Clinic,ngo,Migori,-0.8765,33.9367
+13805,Migori County Referral Hospital,4,Primary care hospitals,public,Migori,-1.06042,34.47627
+17728,GK Prison Dispensary (Migori),2,Dispensary,public,Migori,-1.06496,34.47672
+17737,Migori Health Station Clinic,2,Medical Clinic,private,Migori,-1.06339,34.47318
+13806,Migori T T C Dispensary,2,Dispensary,public,Migori,-1.06719,34.4524
+29757,Mildred Smith Health Center,3,Basic Health Centre,ngo,Kisumu,-0.153632,35.077553
+27528,Mildred Smith Mission Health Center,3,Basic Health Centre,private,Kisumu,-0.115207,34.759634
+20332,Milenye Dispensary,2,Dispensary,public,Kisumu,-0.425859,37.1477932
+24348,Milestone Medical Centre,2,Medical Clinic,private,Kisii,-0.65171,34.77187
+13808,Milimani Hospital,4,Primary care hospitals,private,Kisumu,-0.1217,34.75328
+23842,Milimani Medical Centre,2,Medical Clinic,private,Homa Bay,-0.727426,34.3610196
+27163,Millany Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.7310335,34.3667008
+23042,Millenium Medical Centre (Etago),3,MEDICAL CENTER,private,Kisii,-0.90406,34.662281
+13803,Mindhine Dispensary,2,Dispensary,public,Siaya,0.0475,34.53381
+16766,Miniambo Health Centre,3,HEALTH CENTRE,public,Homa Bay,-0.53761,34.48563
+27806,Minto Family Healthcare Services,4,HOSPITALS,private,Kisii,-0.85990559,34.9400578
+26947,Minto Medical Centre,3,Medical Center,private,Kisii,-0.6586182,34.6672666
+13809,Minyenya Health Centre,3,Basic Health Centre,public,Migori,-0.69214,34.6198
+29776,Minyiri Dispensary,2,Dispensary,public,Siaya,-0.160557,34.133822
+18075,Miorre Health Centre,3,Basic Health Centre,public,Homa Bay,-0.50545,34.2372
+13810,Miranga Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.07642,34.57942
+13811,Miriri Dispensary,2,Dispensary,public,Nyamira,-0.6803541,34.87243595
+13812,Miriu Health Centre,3,Basic Health Centre,public,Homa Bay,-0.35494,34.75608
+13814,Misesi Sub County Hospital,4,Primary care hospitals,public,Kisii,-0.74101,34.68447
+13815,Misori Dispensary,2,Dispensary,public,Siaya,-0.31856,34.278
+13816,Miwani Health Centre,3,Basic Health Centre,public,Kisumu,-0.05023,34.97964
+13817,Mnara Dispensary,2,Dispensary,public,Kisumu,-0.16969,35.23274
+13818,Mochenwa Health Centre,3,Basic Health Centre,public,Nyamira,-0.721077,34.9737
+31990,Mochenwa Royal-Summit Health Clinic,2,Medical Clinic,private,Nyamira,-0.746712,34.965423
+28105,Mochorwa Dispensary,2,Dispensary,public,Kisii,-0.8910172,34.695492
+25132,Modesity Medical Clinic,2,Medical Clinic,private,Kisii,-0.8644578,34.7611959
+23900,Mogonga crescent medical centre ( Kenyenya),3,Medical Center,private,Kisii,-0.8644578,34.7611959
+17713,Mogonga Maternity and Nursing Home (Kenyenya),3,Comprehensive Health Centre,private,Kisii,-0.86656,34.7666
+24149,Mogonga Medical and Diagnostic Centre,3,Basic Health Centre,private,Kisii,-0.8609422,34.7591676
+16721,Mogori-Komasimo Health Centre,3,Basic Health Centre,public,Migori,-1.14276,34.5752
+30075,Mogumo Medical Centre,4,Medical Center,private,Nyamira,-0.528327,35.025051
+25495,Mogumo Medical Centre (Kisii),3,Medical Center,private,Kisii,-0.6042,34.6864
+24840,Mogumo Medical Centre (Nyamira),3,Medical Center,private,Nyamira,-0.500275,34.88821086
+26220,Mogweko Dispensary,2,Dispensary,public,Kisii,-0.8392363,34.9172577
+26961,Moheto United Methodist Mission Health Centre,3,Nursing Homes,faith,Migori,-1.143456,34.42465
+13819,Mokason Clinic,2,Medical Clinic,private,Kisii,-0.65878,34.7605
+28675,Mollem Medical Clinic,2,Medical Clinic,private,Kisumu,-0.12382112,34.7940011
+18576,Mong'oni Dispensary,2,Dispensary,public,Nyamira,-0.72923971,34.90341025
+16982,Mongorisi Health Centre,3,Basic Health Centre,public,Nyamira,-0.66108,35.00445
+13821,Monianku Health Centre,3,Basic Health Centre,faith,Kisii,-0.95801,34.70825
+18447,Moogi Dispensary,2,Dispensary,public,Kisii,-0.87644,34.70189
+16261,Moshi Clinic,2,Medical Clinic,private,Migori,-1.20823,34.47171
+18580,Mosobeti Dispensary,2,Dispensary,public,Nyamira,-0.67898,34.99334
+20114,Mosocho Market Disp,2,Dispensary,public,Kisii,-0.4789362,36.28862131
+22450,Mosora Dispensary,2,Dispensary,public,Kisii,-0.811264,34.749342
+13824,Motemorabu Dispensary,2,Dispensary,public,Migori,-1.18309,34.41133
+24373,Mother Flora Medical Centre.,3,Medical Center,private,Migori,-1.160744,34.358367
+21467,Mothersolbrit Nursing Home,3,NURSING HOME,private,Migori,-1.30636,34.61594
+23769,Motongori Medical Center,2,Medical Clinic,private,Migori,-1.136115,34.443737
+13826,Motontera Dispensary,2,Dispensary,public,Nyamira,-0.497,34.87824
+16984,Motonto Health Centre,3,Basic Health Centre,public,Kisii,-0.7249,34.72125
+22970,Mount Olive Medical Centre,2,Medical Clinic,private,Kisii,-0.561245,34.731852
+26723,Msamwema Medical Centre,2,Medical Clinic,private,Migori,-1.20712,34.472306
+13830,Muchebe Dispensary,2,Dispensary,public,Migori,-1.19747,34.49484
+16272,Mugabo Dispensary,2,Dispensary,public,Migori,-1.14826,34.3461
+13831,Muhoroni County Hospital,4,Primary care hospitals,public,Kisumu,-0.15112,35.20573
+13832,Muhoroni Sugar Company (Musco) Dispensary,2,Dispensary,private,Kisumu,-0.15182,35.18489
+13833,Muhuru Sub-County Hospital,4,Primary care hospitals,public,Migori,-1.01294,34.1318
+27422,Muhwayo Dispensary,2,Dispensary,public,Siaya,0.212206,34.377832
+13834,Mulaha Dispensary,2,Dispensary,public,Siaya,0.02967,34.15618
+17523,Mur Malanga Dispensary,2,Dispensary,public,Siaya,-0.00248,34.25229
+13835,M.V Patel Medical Clinic,2,Medical Clinic,private,Kisumu,-0.10143,34.75305
+32067,Mwache dispensary,2,Dispensary,public,Migori,-1.029748,34.443258
+26775,Mwamogesa Dispensary,2,Dispensary,public,Kisii,-0.654295,34.774273
+23522,Mwiregwa Health Centre,2,Basic Health Centre,public,Homa Bay,-0.621242,34.214614
+16273,Namba Kodero Dispensary,2,Dispensary,public,Migori,-1.00793,34.27794
+31468,Namba Medicare,2,Medical Clinic,private,Migori,-1.09445,34.45604
+13839,Ndeda Dispensary,2,Dispensary,public,Siaya,-0.218546,34.118499
+17345,Ndege Oriedo Dispensary,2,Dispensary,public,Migori,-0.68782,34.59122
+13840,Ndere Health Centre,3,Basic Health Centre,public,Siaya,0.13766,34.38299
+20173,Ndere Health Centre,3,Basic Health Centre,public,Homa Bay,-1.031726,37.0748342
+25080,Ndhiwa Nursing Home,3,Nursing and Maternity Home,private,Homa Bay,-0.7236119,34.3321241
+13841,Ndhiwa Sub county Hospital,4,Primary care hospitals,public,Homa Bay,-0.73166,34.36701
+13842,Ndhuru Health Centre,3,Basic Health Centre,public,Homa Bay,-0.51271,34.41892
+13843,Ndiru Level 4 Hospital,3,Primary care hospitals,public,Homa Bay,-0.52233,34.57814
+16771,Ndisi Health Center,3,Basic Health Centre,public,Homa Bay,-0.68057,34.34749
+30591,Ndonyo Community Based Nursing Home,2,Nursing and Maternity Home,faith,Kisii,-0.52792,34.84608
+19868,Nduga Health Centre,3,Basic Health Centre,public,Homa Bay,-1.00472,34.87947
+16787,Nduru Dispensary,2,Dispensary,public,Siaya,0.0106,34.36116
+13848,Nduru Kadero Health Centre,3,Basic Health Centre,public,Kisumu,-0.06836,34.46748
+13847,Nduru Sub County Referral Hospital,4,Primary care hospitals,public,Kisii,-0.80782,34.62814
+31522,Ndwara Dispensary (Rarieda),2,Dispensary,public,Siaya,-0.177052,34.356608
+31979,Nebo Healthcare Limited,3,Medical Center,private,Kisii,-0.6574553,34.7700505
+32215,Neda Community Medical Centre,2,Medical Clinic,private,Migori,-1.0256958,34.331944
+18338,Nehemiah International Dispensary,2,Medical Clinic,ngo,Kisumu,-0.04807,34.90291
+29323,Nelepek Medical Care Centre,2,Medical Clinic,private,Homa Bay,-0.729241,34.368678
+23755,NEOCARE MEMORIAL HOSPITAL,4,Primary care hospitals,private,Migori,-1.005398,34.48049
+24383,Neocare,2,Medical Clinic,private,Kisii,-0.6819389,34.772407
+24189,Neocare Specialist Hospital,4,Primary care hospitals,private,Kisii,-0.7963619,34.7237198
+26945,Neoglobal Medicare Hospital,4,Primary care hospitals,private,Migori,-0.955395,34.5120546
+25955,Neorao Medical clinic,2,Medical Clinic,private,Kisumu,-0.045539,34.643453
+24501,Nephrology And Hypertension Associates LTD,2,Medical Clinic,private,Kisumu,-0.114099,34.756089
+27098,Neptune Health Care,2,Medical Clinic,private,Nyamira,-0.75629,35.01652
+24700,New Era Medical,2,Medical Clinic,private,Kisii,-0.657979,34.770842
+24213,New Hope,2,Medical Clinic,private,Kisii,-0.6615,34.7472
+18792,New Hope Medical Clinic (Manga),2,Medical Clinic,private,Nyamira,-0.632812,34.870591
+26194,New Ikonge Medical Centre,3,Medical Center,private,Nyamira,-0.529882,35.021461
+23782,New Life Medical Center,2,Medical Clinic,private,Migori,-1.12142,34.53392
+26362,Newgates Medicare centre,2,Medical Center,private,Kisii,-0.6789777,34.711573
+13849,Ngegu Health Centre,2,Basic Health Centre,public,Homa Bay,-0.49253,34.51017
+13850,Ngere Health Centre,3,Basic Health Centre,public,Migori,-0.75643,34.57661
+17711,Ngeri Health Centre,2,Basic Health Centre,public,Homa Bay,-0.59819,34.10402
+20168,Ngeta Health centre,3,Basic Health Centre,public,Homa Bay,1.01502,35.000709
+13851,Ngisiru Dispensary,2,Dispensary,public,Migori,-1.14022,34.4664462
+27696,Ngiya Community Hospital Limited,4,Primary care hospitals,private,Siaya,0.029159,34.3776957
+13852,Ng'iya Health Centre,3,Basic Health Centre,faith,Siaya,-0.04497,34.37273
+13853,Ngodhe Dispensary,2,Dispensary,public,Migori,-0.71103,34.54157
+13854,Ng'odhe Island Health Centre,2,Basic Health Centre,public,Homa Bay,-0.35246,34.19039
+24180,Ngolo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.3870037,34.5543403
+17052,Ng'ong'a Dispensary,2,Dispensary,public,Migori,-0.95299,34.54349
+17526,Nguge Dispensary,2,Dispensary,public,Siaya,0.00187,34.42391
+26890,Ng'uono Medical Centre,3,Medical Center,private,Homa Bay,-0.49928804,34.744173
+24335,NICE VEEW,3,Medical Center,private,Siaya,-0.2345317,34.21317
+13856,Nightingale Medical Centre,4,Medical Center,private,Kisumu,-0.08317,34.7728
+24317,Nightingale Medical Centre-Milimani,4,Medical Center,private,Kisumu,-0.10775,34.75564
+31547,POINT OF GRACE Nikea MMT,2,Medical Clinic,private,Kisumu,-0.137756,34.593552
+24729,Nissi Medical Centre,2,Medical Center,private,Kisumu,-0.15038,34.82596
+32074,Njiri Dispensary,2,Dispensary,public,Migori,-0.78176,34.613087
+24212,Nova Pryme Health,2,Medical Center,private,Kisii,-0.657567,34.771632
+26363,Ntimaru Medicare Services,3,Nursing Homes,private,Migori,-1.33881,34.68773
+24448,Ntimaru Milimani Health Clinic,2,Medical Clinic,private,Migori,-1.33418,34.67613
+13858,Ntimaru Sub County Hospital,4,Primary care hospitals,public,Migori,-1.33418,34.68676
+20198,Ntunyigi Medical Clinic,2,Medical Clinic,private,Migori,-1.192863,34.618683
+29326,Nyabeda dispensary,2,Dispensary,public,Siaya,0.128931,34.405842
+13859,Nyabikaye Dispensary,2,Dispensary,faith,Migori,-1.2318,34.486527
+13860,Nyabikomu Dispensary,2,Dispensary,faith,Nyamira,-0.59578,34.96636
+27931,Nyabikongori Medical centre,3,Medical Center,private,Migori,-1.258701,34.611421
+28728,Nyabiore Dispensary,2,Dispensary,public,Kisii,-0.9488912,34.7379935
+16880,Nyabiosi Health Centre,3,Basic Health Centre,public,Kisii,-0.94902,34.6321
+16423,Nyabioto Dispensary,2,Dispensary,public,Kisii,-0.67609,34.73916
+13861,Nyabite Clinic,2,Medical Clinic,private,Nyamira,-0.515649,34.9168
+24648,Nyabohanse Medical Centre,2,Medical Center,private,Migori,-1.20712,34.472306
+13862,Nyabokarange Dispensary,2,Dispensary,public,Migori,-1.17217,34.53995
+18865,Nyabola CDF Dispensary,2,Dispensary,public,Kisumu,-0.33879,34.90544
+13864,Nyabondo Mission Hospital,4,Primary care hospitals,faith,Kisumu,-0.38168,34.97848
+18867,Nyabondo Rehabilitation Centre,2,Dispensary,faith,Kisumu,-0.38172,34.97882
+13865,Nyaburi Clinic,2,Medical Clinic,private,Migori,-1.09447,34.45287
+13866,Nyabururu Dispensary,2,Dispensary,faith,Kisii,-0.65515,34.74475
+20289,Nyabweri Dispensary,2,Dispensary,public,Nyamira,-1.26034,37.11416
+13867,Nyacheki Sub County Hospital,4,Primary care hospitals,public,Kisii,-0.89071,34.8772
+13868,Nyachenge Dispensary,2,Dispensary,public,Kisii,-0.8443,34.77546
+13869,Nyachogochogo Dispensary,2,Dispensary,public,Kisii,-0.8648307,34.8200924
+24431,Nyachwaya Medical Clinic,2,Medical Clinic,private,Nyamira,-0.6806897,34.8225888
+32019,Nyadado Dispensary,2,Dispensary,public,Kisumu,-0.131689,34.549627
+13870,Nyadenda Health Centre,3,Basic Health Centre,public,Homa Bay,-0.60605,34.23837
+17535,Nyadhi Dispensary,2,Dispensary,public,Siaya,0.08238,34.18002
+24068,Nyagacho Dispensary,2,Dispensary,public,Nyamira,-0.680845,35.0648835
+16266,Nyagancha Dispensary,2,Dispensary,public,Nyamira,-0.707634,34.8937
+22469,Nyagancha Dispensary (Bobasi),2,Dispensary,public,Kisii,-0.744285,34.731558
+13871,Nyagesenda Dispensary,2,Dispensary,faith,Kisii,-0.58515,34.81869
+16881,Nyagichenche (SDA) Dispensary,2,Dispensary,faith,Kisii,-0.76056,34.64529
+13872,Nyagiki Dispensary,2,Dispensary,public,Kisii,-0.76715,34.76468
+13874,Nyagoko Dispensary,2,Dispensary,public,Siaya,-0.17535,34.29557
+13875,Nyagoro Health Centre,3,Comprehensive Health Centre,public,Homa Bay,-0.51561,34.535474
+13876,Nyagoto Dispensary,2,Dispensary,public,Kisii,-0.54442,34.80708
+13873,Nyagowa Elck Health Centre,3,Basic Health Centre,faith,Homa Bay,-0.52445,34.67592
+13877,Nyaguda Health Center,3,Comprehensive Health Centre,public,Siaya,-0.21243,34.21883
+24064,Nyaguda Medical Centre,2,Medical Center,private,Kisumu,-0.384158,34.888553
+13878,Nyaguta,2,Dispensary,public,Kisii,-0.74249,34.80746
+21292,Nyagwara Dispensary,2,Dispensary,public,Siaya,-0.24900001,34.31999999
+13879,Nyagwethe Dispensary,2,Dispensary,faith,Homa Bay,-0.61089,34.09796
+31500,Nyahera Health Centre,3,Basic Health Centre,public,Homa Bay,-0.5377445,34.7364619
+13880,Nyahera Sub Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.03495,34.71281
+24801,Nyaiguta dispensary,2,Dispensary,public,Nyamira,-0.691945,34.9925
+16666,Nyaitara Dispensary,2,Dispensary,public,Migori,-1.20636,34.6381
+13881,Nyakach (AIC) Dispensary,2,Dispensary,faith,Kisumu,-0.38434,34.93101
+13921,Nyakach County Hospital,4,Primary care hospitals,public,Kisumu,-0.31293,34.93741
+23197,Nyakegogi Disp.,2,Dispensary,public,Nyamira,-0.757934,35.014999
+13882,Nyakegogi Dispensary,2,Dispensary,public,Kisii,-0.75259,34.77343
+22657,Nyakeiboreire Health Centre,3,Basic Health Centre,public,Kisii,-0.826355,34.660043
+24011,Nyakeore Dispensary,2,Dispensary,public,Nyamira,-0.63943,34.98057
+22699,Nyakeyo Dispensary,2,Dispensary,public,Kisii,-0.86845,34.64665
+29798,Nyakoe Diagnosis and Medical Centre,2,Medical Clinic,private,Kisii,-0.659745,34.771247
+27219,Nyakoko Dispensary,3,Dispensary,public,Kisumu,-0.085731,35.00324
+30210,Nyakumu Dispensary,2,Dispensary,public,Migori,-1.040543,34.124541
+20500,Nyakunguru Dispensary,2,Dispensary,public,Kisumu,-0.09809,35.07307
+13885,Nyakuru Dispensary,2,Dispensary,public,Migori,-0.78542,34.50906
+16275,Nyakurungoto Dispensary,2,Dispensary,public,Migori,-1.03736,34.1897
+13886,Nyakwana Dispensary,2,Dispensary,public,Kisii,-0.75938,34.8078
+18420,Nyakweri Health Centre,2,Basic Health Centre,public,Homa Bay,-0.43333,34.03333
+13888,Nyalenda Nursing Home,3,Comprehensive Health Centre,private,Homa Bay,-0.46587,34.73448
+32073,Nyalganda Dispensary,2,Dispensary,public,Migori,-1.094542,34.326703
+13889,Nyalgosi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.454581,34.68672
+16986,Nyalkinyi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.53279,34.49332
+13890,Nyalunya Health Centre,3,Basic Health Centre,public,Kisumu,-0.11746,34.80916
+29057,Nyalweny Dispensary,2,Dispensary,public,Siaya,0.177081,34.145844
+13891,Nyamache Sub County Referral Hospital,4,Primary care hospitals,public,Kisii,-0.85352,34.82805
+22348,Nyamage Dispensary,2,Dispensary,public,Migori,-0.9752333,34.3835915
+16265,Nyamagesa Dispensary,2,Dispensary,public,Kisii,-0.802632,34.9211
+16878,Nyamagiri Dispensary,2,Dispensary,public,Kisii,-0.67227,34.64011
+22987,Nyamagongwe Dispensary,2,Dispensary,public,Migori,-1.17713,34.4858
+13892,Nyamagundo sub county hospital,4,Primary care hospitals,public,Kisii,-0.63928,34.70238
+25953,Nyamagwa Dispensary,2,Dispensary,public,Kisii,-0.7345709,34.84948
+13893,Nyamagwa Health Centre,3,Basic Health Centre,public,Kisii,-0.79423,34.80105
+13894,Nyamaiya Health Centre,3,Basic Health Centre,public,Nyamira,-0.48712,34.9084
+28379,Nyamaiya Medical Center,3,Medical Center,private,Kisii,-0.966412,34.679116
+13895,Nyamakoroto Dispensary,2,Dispensary,faith,Nyamira,-0.695329,34.9435
+25952,Nyamanengo Dispensary,2,Dispensary,public,Kisii,-0.7478794,34.82418
+13896,Nyamanga Dispensary (Nyatike),2,Dispensary,public,Migori,-0.807805,34.098593
+25596,Nyamanga Health Center (Ndhiwa),3,Basic Health Centre,public,Homa Bay,-0.7084811,34.33384286
+25954,Nyamanga Nyaliande,2,Dispensary,public,Migori,-1.064616,34.47655
+13897,Nyamaraga Sub County Hospital,4,Primary care hospitals,public,Migori,-1.11609,34.34706
+13898,Nyamaranya Dispensary,2,Dispensary,public,Migori,-1.26684,34.53846
+13899,Nyamarimba Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.371554,34.90891
+13900,Nyamasare Dispensary,2,Dispensary,public,Migori,-0.86059,34.44596
+24866,Nyamase Medical Centre,2,Medical Clinic,private,Migori,-1.121311,34.53349
+13901,Nyamasege Dispensary,2,Dispensary,public,Kisii,-0.8336448,34.6809725
+13902,Nyamasi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.62408,34.4521
+13903,Nyamasibi Sub-County Hospital,4,Primary care hospitals,public,Kisii,-0.82412,34.95551
+18295,Nyamatwoni Dispensary,2,Dispensary,public,Kisii,-0.61431,34.65241
+19867,Nyambare Dispensary,3,Basic Health Centre,public,Homa Bay,-1.28363,37.11884
+13905,Nyambari Geke Dispensary,2,Dispensary,public,Nyamira,-0.66787,34.9121
+27337,Nyamboyo Dispensary,2,Dispensary,public,Siaya,0.11833002,34.1391
+25950,Nyambunwa Dispensary (Kenyenya),2,Dispensary,public,Kisii,-0.92204692,34.8054546
+13906,Nyambunwa Medical Clinic,2,Medical Clinic,private,Kisii,-0.67839,34.70762
+22984,Nyamekoma Dispensary,2,Dispensary,public,Migori,-1.17283,34.43824
+13907,Nyamekongoroto Health Centre,3,Basic Health Centre,public,Migori,-1.148174,34.496752
+13908,Nyamemiso Dispensary,2,Dispensary,public,Kisii,-0.69725,34.81683
+13910,Nyametembe Dispensary,2,Dispensary,public,Migori,-1.35791,34.70068
+18342,Nyamira Royal Clinic,2,Medical Clinic,private,Nyamira,-0.569911,34.933292
+31996,Nyamira Teaching & Referral Hospital Private Wing,5,Secondary care hospitals,public,Nyamira,-0.5571143,34.9292724
+26153,Nyamiranga Devine Mercy,2,Dispensary,faith,Nyamira,-0.6716471,35.0039217
+25759,Nyamogo Health Center,3,Basic Health Centre,public,Homa Bay,-0.7394367,34.2553872
+13983,Nyamogonchoro Health Centre,3,Basic Health Centre,public,Kisii,-0.898421,34.679
+24012,Nyamokenye Dispensary,2,Dispensary,public,Nyamira,-0.48812,34.90866
+20133,Nyamokenye Health Centre(Sameta),3,Basic Health Centre,public,Kisii,-0.0276079,37.6586046
+13914,Nyamonye Mission Dispensary,2,Dispensary,faith,Siaya,-0.05125,34.13787
+31274,Nyamotambe Dispensary,2,DISPENSARY,public,Migori,-1.262086,34.584563
+27166,Nyamsenda Dispensary,2,Dispensary,public,Siaya,0.273188,34.250789
+22382,Nyamusi Medical Centre,2,Medical Clinic,private,Nyamira,-0.48391,34.97104
+26360,Nyamusi Medicare,2,Nursing Homes,private,Nyamira,-0.5824349,34.8788815
+13916,Nyamusi Sub-County Hospital,4,Primary care hospitals,public,Nyamira,-0.47317,34.97081
+27321,Nyamwanga Dispensary,2,Dispensary,public,Nyamira,-0.68023908,34.890061
+32102,Nyamware dispensary,2,Dispensary,public,Migori,-1.08822,34.484354
+22459,Nyamware Gioka Dispensary,2,Dispensary,public,Kisii,-0.8108274,34.829034
+27104,Nyamware Health Centre,3,Basic Health Centre,public,Kisumu,-0.16268,34.80765
+20333,Nyamwetureko,2,Dispensary,public,Nyamira,1.449881,35.130261
+32052,Nyamwini Disensary,2,Dispensary,public,Migori,-1.233634,34.465077
+13917,Nyanchonori Dispensary,2,Dispensary,public,Nyamira,-0.744175,34.9085
+13918,Nyanchwa Hospital,4,Primary care hospitals,faith,Kisii,-0.68033,34.76669
+13919,Nyandago Koweru Dispensary,2,Dispensary,public,Migori,-1.03669,34.25485
+16877,Nyandiwa Baptist Health Centre,2,Basic Health Centre,faith,Homa Bay,-0.4177,34.91885
+13920,Nyandiwa Level IV Hospital,4,Primary care hospitals,public,Homa Bay,-0.72455,34.05126
+13922,Nyandoche Ibere Dispensary,2,Dispensary,public,Nyamira,-0.72559,35.01195
+27018,Nyanenje Health Centre,3,Basic Health Centre,public,Homa Bay,-0.3832,34.7574
+20172,Nyangajo Health Centre,3,Basic Health Centre,public,Homa Bay,0.631101,34.6553467
+13923,Nyangande Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.20814,34.84557
+13925,Nyangena Hospital,4,Primary care hospitals,private,Kisii,-0.66243,34.74911
+13924,Nyangena Sub District Hospital (Manga),4,Primary care hospitals,public,Nyamira,-0.681816,34.847074
+13926,Nyangiela Sub District,4,Primary care hospitals,public,Homa Bay,-0.53946,34.70716
+13927,Nyangoge Health Centre,3,Basic Health Centre,public,Migori,-1.17244,34.47696
+13929,Nyang'oma Mission Health Centre,3,Basic Health Centre,faith,Siaya,-0.15457,34.19475
+13928,Nyang'oma Sub county Hospital,4,Primary care hospitals,public,Kisumu,-0.145931,35.044567
+20501,Nyangore Dispensary,2,Dispensary,public,Kisumu,-1.5368344,36.97748
+16988,Nyangweta Health Centre,3,Basic Health Centre,public,Nyamira,-0.65574,34.95844
+26432,Nyankongo Dispensary,2,Dispensary,public,Nyamira,-0.60635,34.98784
+16990,Nyansabakwa Health Centre,3,Basic Health Centre,public,Nyamira,-0.51506,34.89191
+13934,Nyansancha Dispensary,2,Dispensary,public,Kisii,-0.69502,34.75321
+13937,Nyansiongo Nursing Home,3,Basic Health Centre,private,Nyamira,-0.76235,35.01563
+18446,Nyanturago Health Centre,3,Basic Health Centre,public,Nyamira,-0.65065,34.94147
+24442,Nyanza Royal Family Hospital,3,Medical Center,private,Kisumu,-0.26495,34.97278
+16876,Nyaoga Health Centre,3,Basic Health Centre,public,Homa Bay,-0.34955,34.52025
+17714,Nyaore Dispensary,2,Dispensary,public,Kisii,-0.60012,34.7796
+17738,Nyarami VCT,2,Medical Clinic,ngo,Migori,-1.06486,34.47666
+24650,Nyarangi Medical Centre,3,Medical Center,private,Migori,-1.179275,34.626699
+13940,Nyarongi Dispensary,2,Dispensary,public,Migori,-0.99536,34.36982
+19860,Nyarut Health Centre,3,Basic Health Centre,public,Homa Bay,-0.47,34.5
+13941,Nyasese Dispensary,2,Dispensary,public,Migori,-1.21299,34.4955
+13942,Nyasike Dispensary,2,Dispensary,public,Kisii,-0.852338,34.9723
+20075,Nyasoko Dispensary,2,Dispensary,public,Migori,-0.50151,36.32373
+13943,Nyasore Dispensary,2,Dispensary,faith,Kisii,-0.57085,34.77067
+13944,Nyathengo Dispensary,2,Dispensary,public,Siaya,0.05181,34.36196
+27125,Nyatieko Gesusu Health Services,3,Medical Center,private,Kisii,-0.63731,34.79029
+13945,Nyatike Health Centre,3,Basic Health Centre,public,Kisii,-0.74203,34.63857
+13946,Nyatoto Health Centre,3,Basic Health Centre,public,Homa Bay,-0.55661,34.27185
+18051,Nyawango Health Cntre,2,Basic Health Centre,public,Homa Bay,-0.41461,34.75861
+13947,Nyawara Health Centre,3,Basic Health Centre,public,Siaya,0.09451,34.4888
+19863,Nyawawa Health Centre,3,Basic Health Centre,public,Homa Bay,-0.65,34.6
+19864,Nyawita Health Centre,2,Basic Health Centre,public,Homa Bay,-1.17317,36.83156
+27293,Nyawita Medical Clinic,2,Medical Clinic,private,Kisumu,-0.077954,34.772755
+20038,Nyayiera Dispensary,2,Dispensary,public,Siaya,5.01779,35.59455
+13948,Nyenye Misori Dispensary,2,Dispensary,public,Siaya,-0.10144,34.06874
+29387,Nyitienge Health Centre,3,Basic Health Centre,public,Kisumu,-0.1358915,34.6042676
+21514,Nyodima Dispensary,2,Dispensary,public,Siaya,-0.10647,34.2265
+13949,NYS Health Centre (Suba),2,Basic Health Centre,public,Homa Bay,-0.60789,34.25982
+24731,Oasis Doctors Plaza Kisii,3,Medical Center,private,Kisii,-0.659123,34.770842
+20051,Oasis Doctors Plaza Medical Centre (Migori),2,Medical Clinic,private,Migori,-0.25628,36.37511
+23820,Oasis Doctors Plaza-Tom Mboya Estate,4,Primary care hospitals,private,Kisumu,-0.08064,34.76928
+29819,Oasis Health Family Medicine Services Limited,2,Medical Clinic,private,Kisii,-0.7806931,34.9472155
+24098,Oasis Health Siaya,4,Primary care hospitals,private,Siaya,0.05979,34.289954
+24541,Oasis Health Sirare Medical Centre,2,Medical Clinic,private,Migori,-1.240739,34.476138
+23702,Oasis Maternity and Nursing Home,4,Primary care hospitals,private,Nyamira,-0.757934,35.014999
+20619,Oasis Specialist Hospital,4,Primary care hospitals,private,Kisii,-3.176905,39.784026
+13950,Obalwanda Health Centre,2,Basic Health Centre,public,Homa Bay,-0.49418,34.2833
+28894,Obambo Dispensary,2,Dispensary,public,Siaya,0.039035,34.217621
+13952,Ober Kabuoch Health Center,3,Basic Health Centre,public,Homa Bay,-0.76661,34.43956
+13953,Ober Level 4Hospital,3,Primary care hospitals,public,Homa Bay,-0.48676,34.81052
+29396,Obino Dispensary,2,Dispensary,public,Kisumu,-0.075386,34.877861
+13955,Oboch Dispensary,2,Dispensary,public,Kisumu,-0.38896,34.93802
+32101,Oboke dispensary,2,Dispensary,public,Migori,-1.024179,34.389004
+23770,Obomo Medicare Clinic Omogonchoro,2,Medical Clinic,private,Nyamira,-0.68110003,34.8222
+30614,Obonyo Rehabilitation Hospital Ltd,3,Medical Center,private,Homa Bay,-0.5399201,34.7319492
+13956,Obumba Health Centre,2,Basic Health Centre,public,Kisumu,-0.09184,34.90175
+29553,Obunga Dispensary-Kisumu,2,Dispensary,public,Kisumu,-0.081235,34.765485
+26499,Obunga Family Health Centre,3,Medical Clinic,private,Kisumu,-0.08084799,34.763031
+19866,Obuya Health Centre,2,Basic Health Centre,public,Homa Bay,-1.29055,37.21435
+13958,Obwanda Health Centre,2,Basic Health Centre,public,Homa Bay,-0.47666,34.59013
+20568,Obware Dispensary,2,Dispensary,public,Migori,-0.8,34.18
+22407,Obwogre Dispensary,2,Dispensary,public,Siaya,0.278103,34.213592
+13959,Ochuna Dispensary,2,Medical Clinic,ngo,Migori,-1.08893,34.25262
+28581,Odaso Health Center,3,Basic Health Centre,public,Homa Bay,-0.7387089,34.4109748
+21488,Odino Health Centre,3,Basic Health Centre,public,Homa Bay,-0.37672,34.80953
+13960,Ogada Health Centre,3,Basic Health Centre,faith,Migori,-1.10196,34.28948
+13961,Ogam Dispensary,2,Dispensary,public,Siaya,-0.02632,34.12472
+13962,Ogande Dispensary,2,Dispensary,faith,Homa Bay,-0.58832,34.50667
+18078,Ogando Health Centre,2,Basic Health Centre,public,Homa Bay,-0.5997,34.33293
+13964,Ogango Health Centre,3,Basic Health Centre,public,Nyamira,-0.532532,34.8808
+16257,Ogembo Medical Clinic,2,Medical Clinic,private,Kisii,-0.79871,34.72395
+13965,Ogen Dispensary,2,Dispensary,public,Kisumu,-0.03917,35.18204
+13966,Ogero Dispensary,2,Dispensary,public,Siaya,0.00552,34.4828
+13967,Ogongo Level 4 Hospital,4,Primary care hospitals,public,Homa Bay,-0.57345,34.37187
+13968,Ogra Health Centre,3,Basic Health Centre,ngo,Kisumu,-0.11154,34.95048
+28516,Ogwang Bware Health Centre,3,Basic Health Centre,public,Homa Bay,-0.3966004,34.6947642
+13969,Ogwedhi Health Centre,3,Basic Health Centre,public,Migori,-1.11358,34.62118
+13970,Ojele Memorial Hospital,4,Primary care hospitals,private,Migori,-1.09793,34.46109
+13971,Ojola Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.06627,34.64551
+21610,Ojunge Health Centre,3,Basic Health Centre,public,Homa Bay,-0.64913,34.49304
+29894,Ojwando (Duplicate),2,Dispensary,public,Homa Bay,-0.5143383,34.768819
+20152,Ojwando Health Centre,2,Basic Health Centre,public,Homa Bay,-0.10234,34.78287
+20666,Okana Dispensary,2,Dispensary,public,Kisumu,-0.1393,34.89143
+22532,Okita Health Center,3,Basic Health Centre,ngo,Homa Bay,-0.3826571,34.7630164
+13973,Okitta Maternity Nursing Home,3,Comprehensive Health Centre,private,Homa Bay,-0.4482,34.89139
+16259,Okok Health Center,3,Basic Health Centre,public,Homa Bay,-0.6829,34.42877
+13974,Olando Health Centre,2,Basic Health Centre,public,Homa Bay,-0.43246,34.65263
+29029,Olare Medical Centre,2,Medical Center,private,Homa Bay,-0.49195,34.51648
+13975,Olasi Dispensary,2,Dispensary,public,Migori,-1.0761,34.2091
+13976,Olasi Dispensary (Nyando),2,Dispensary,public,Kisumu,-0.26736,35.04453
+22499,Olengo Dispensary,2,Dispensary,public,Siaya,0.053625,34.439976
+13977,Olps Clinic,2,Dispensary,faith,Kisumu,-0.07817,34.79355
+22906,Olympus Medical Centre,3,Medical Center,private,Siaya,0.087858,34.533972
+13978,Ombek Health Centre,3,Comprehensive Health Centre,public,Homa Bay,-0.5677796,34.6641105
+17607,Ombo Bita Dispensary,2,Dispensary,public,Migori,-0.87681,34.51954
+13979,Ombo Kachieng' Health Center,3,Basic Health Centre,public,Homa Bay,-0.73314,34.45512
+17039,Ombo Kowiti Dispensary,2,Dispensary,public,Migori,-0.91493,34.41411
+13980,Omboga Health Centre,3,Basic Health Centre,public,Homa Bay,-0.43925,34.62273
+21305,Omboye Ubuntu Afya Clinic,2,Medical Clinic,private,Siaya,-0.155388,34.313757
+24746,Omia Diere,2,Dispensary,public,Siaya,-0.1616075,34.415491
+13981,Omiro Health Centre,3,Comprehensive Health Centre,public,Homa Bay,-0.45299,34.80357
+13982,Omobera Dispensary,2,Dispensary,public,Kisii,-0.89096,34.74765
+13984,Omogwa Dispensary,2,DISPENSARY,public,Kisii,-0.796646,34.6345
+26065,Omorembe Community Hospital,4,Primary care hospitals,private,Kisii,-0.8504405,34.7221782
+13985,Omorembe Sub County Hospital,4,Primary care hospitals,faith,Kisii,-0.84779,34.72154
+27900,Omoya Medical Centre,2,Medical Clinic,private,Homa Bay,-0.53539,34.54253
+24867,Omulo Dispensary,2,Dispensary,public,Migori,-0.950572,34.471855
+29273,Ondati Health Center,3,Basic Health Centre,public,Homa Bay,-0.8020744,34.391443
+17515,Oding Dispensary,2,Dispensary,public,Siaya,0.02241,34.49949
+16277,Ondong Dispensary,2,Dispensary,public,Migori,-1.09443,34.52534
+16985,Oneno Health Centre,3,Basic Health Centre,public,Homa Bay,-0.55689,34.54841
+29412,Ongadi Dispensary,2,Dispensary,public,Kisumu,-0.021768,34.775161
+23442,Ongako Health Center,3,Basic Health Centre,public,Homa Bay,-0.6927,34.4632
+29365,Ongalo Dispensary,2,Dispensary,public,Kisumu,-0.08896,34.649443
+18892,Ong'amo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.495031,34.662471
+23413,Ongeng Community Medical Clinic,2,Medical Clinic,ngo,Homa Bay,-0.6656853,34.4179176
+13987,Ong'ielo Health Centre,3,Basic Health Centre,public,Siaya,-0.16875,34.37778
+13988,Ongito Dispensary,2,Dispensary,public,Migori,-0.8790683,34.363358
+13989,Ongo Sub County Hospital,3,Primary care hospitals,public,Migori,-0.6623,34.5712
+29142,Onyango Agumba Hospital,4,Primary care hospitals,private,Kisumu,-0.07689,34.79552
+17173,Onyinjo Dispensary,2,Dispensary,public,Kisumu,-0.07104,34.53725
+20209,Onyuongo Dispensary,2,Dispensary,public,Kisumu,-1.4360341,36.96593
+13990,Opapla Health Centre,3,Basic Health Centre,public,Kisumu,-0.09656,34.41908
+16973,Openda Dispensary,2,Dispensary,public,Kisii,-0.87572,34.66757
+28416,Optex Opticians,2,Medical Clinic,private,Kisii,-0.659191,34.771384
+27024,Optimum Health Consultants,2,Medical Clinic,private,Kisumu,-0.086173,34.76354
+18800,Oren Health Centre,3,Basic Health Centre,public,Kisumu,-0.18689,35.07167
+13991,Oresi Sub County Hospital,3,Primary care hospitals,public,Kisii,-0.67708,34.77773
+16284,Oriang (SDA) Health Centre,3,Basic Health Centre,public,Homa Bay,-0.39968,34.62755
+18086,Oriang' Alwala Dispensary,2,Dispensary,public,Kisumu,-0.14491,34.48159
+18422,Oriang Kanyadwera Dispensary,2,Dispensary,public,Kisumu,-0.07289,34.45264
+16767,Oridi Health Center,3,Basic Health Centre,public,Homa Bay,-0.77833,34.37896
+30658,Orizon Medical Clinic,2,Medical Center,private,Migori,-0.968236,34.256389
+13992,Oroche Dispensary,2,Dispensary,public,Kisii,-0.66678,34.71222
+29321,Orombe Dispensary,2,Dispensary,public,Siaya,-0.014436,34.37193
+13993,Oruba Nursing and Maternity Home,3,Basic Health Centre,private,Migori,-1.06785,34.46486
+13994,Orwaki Dispensary,2,Dispensary,public,Nyamira,-0.48126,34.95081
+17726,Osani Community Dispensary,2,Dispensary,public,Homa Bay,-0.8375,34.3018
+23397,Osani Community Health & Development Centre,2,Medical Clinic,private,Homa Bay,-0.55323,34.45283
+26232,Osani Community Health & Development- Mbita,3,Medical Center,private,Homa Bay,-0.471682,34.3364147
+13995,Osano Nursing Home,3,Comprehensive Health Centre,private,Homa Bay,-0.7305,34.37074
+32171,Oscar Specialist Hospital LTD,3,Nursing Homes,private,Kisii,-0.651095,34.762967
+20069,Osewre Dispensary,2,Dispensary,public,Kisumu,3.00152,36.02365
+31535,Osiepe Health Centre,3,Basic Health Centre,public,Homa Bay,-0.524812,34.7377416
+26976,Osiri Health Centre,2,Basic Health Centre,public,Homa Bay,-0.5326151,34.0863198
+23781,Osman Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.4124,34.850332
+25011,Osman Medical Services Annex 1,3,Nursing and Maternity Home,private,Homa Bay,-0.44330244,34.9128007
+30739,Ososi Medical Centre,3,Nursing Homes,private,Kisii,-0.88749,34.75906
+24674,Osure Dispensary,2,Dispensary,public,Siaya,0.187306,34.215402
+13998,Otacho Dispensary,2,Dispensary,public,Migori,-0.84804,34.55513
+22483,Otamba Dispensary,2,Dispensary,public,Kisii,-0.7244554,34.7617343
+18877,Otange Health Center,3,Basic Health Centre,public,Homa Bay,-0.81805,34.37872
+13999,Otati Dispensary,2,Dispensary,public,Migori,-0.76766,34.20473
+14000,Othach Dispensary,2,Dispensary,public,Siaya,-0.050586,34.20696
+14001,Othoch Rakuom Dispensary,2,Dispensary,public,Migori,-1.00658,34.17344
+14002,Othoro Level 4 Hospital (Rachuonyo),3,Primary care hospitals,public,Homa Bay,-0.43524,34.95534
+14003,Othoro Sub County Hospital,4,Primary care hospitals,public,Migori,-0.89053,34.38688
+22744,Otiende Medical clinic,2,Nursing and Maternity Home,private,Homa Bay,-0.66084,34.40681
+20024,Otieno Owala Health Centre,3,Basic Health Centre,public,Kisumu,3.95228,40.10443
+25514,Otondo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.4489525,34.95505079
+14004,Our Lady of Lourdes Dispensary (Gucha),2,Dispensary,faith,Kisii,-0.79924,34.72462
+14005,Ouya Dispensary,2,Dispensary,public,Siaya,-0.18844,34.24527
+24297,OVI Children' Hospital,4,Medical Center,private,Migori,-1.075985,34.477643
+14006,Owens Nursing Home,3,Comprehensive Health Centre,private,Siaya,-0.10985,34.2696
+14007,Oyamo Dispensary,2,Dispensary,public,Siaya,-0.190999,34.2387
+14008,Oyani (SDA) Dispensary,2,Dispensary,faith,Migori,-0.92839,34.3699
+14009,Oyani Sub County Hospital,4,Primary care hospitals,public,Migori,-1.0377,34.58732
+28771,Oyombe Health Centre,2,Basic Health Centre,public,Homa Bay,-0.4074535,34.667622
+24102,Oyugis Outpatient Medical Centre,2,Medical Clinic,private,Homa Bay,-0.502585,34.7382767
+30643,Oyugis Westgate Health Centre,2,Medical Clinic,private,Homa Bay,-0.5059197,34.7252525
+17852,Oyuma Health Centre (Rachuonyo),3,Basic Health Centre,public,Homa Bay,-0.36542,34.61512
+29385,Paga Health Centre,3,Basic Health Centre,public,Kisumu,-0.120172,34.641943
+25828,Pala community Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.35653,34.54565
+19859,Pala Masogo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.64,34.5
+28425,Palma Medical Centre,2,Medical Clinic,private,Kisumu,-0.093918,34.469813
+27114,PAMS DENTAL CARE,2,Medical Clinic,private,Migori,-1.0580685,34.4753063
+31559,Panac Medical Centre,2,Medical Center,private,Kisumu,-0.031458,34.695941
+14012,Pand Pieri Community Dispensary,2,Dispensary,faith,Kisumu,-0.11627,34.75698
+14013,Pap Kodero Health Centre,3,Basic Health Centre,public,Siaya,-0.249182,34.323207
+25018,PASLING MEDICAL CENTRE,3,Medical Center,private,Migori,-0.885887,34.423419
+14014,Pastor Machage Memorial Hospital,4,Primary care hospitals,private,Migori,-1.08713,34.46163
+16419,Paula Nursing Home,3,Comprehensive Health Centre,private,Siaya,0.05291,34.28883
+29529,Peak Dental,2,Medical Clinic,private,Kisii,-0.659111,34.771384
+31446,Pealar Medical Clinic,2,Medical Clinic,private,Kisumu,0.00012,34.796451
+18725,Pedo Dispensary,2,Dispensary,public,Kisumu,-0.33796,34.90802
+31346,Peneza Health Care Limited,4,Primary care hospitals,private,Migori,-0.740663,34.593515
+32129,Perlove Clinic,2,Medical Clinic,private,Homa Bay,-0.4684335,34.0719723
+30222,Petcan Hopewell Medical Clinic and Diagnostic Centre LTD,3,Medical Center,private,Kisii,-0.90461,34.795655
+24817,Peter Plumb Harmony Medical Clinic,2,Medical Clinic,private,Kisumu,-0.02615,34.79221
+32050,Pharmacossy Medical Centre,3,Medical Center,private,Kisii,-0.708486,34.81899
+26884,Philican Medical Clinic,2,Medical Clinic,private,Kisumu,-0.20735,34.84886
+17343,Piny Owacho Dispensary,2,Dispensary,public,Migori,-0.92619,34.45989
+23529,Pioneer,2,Medical Clinic,private,Kisii,-0.72241,34.8369067
+27294,Pivot Medical Centre,2,Medical Clinic,private,Kisumu,-0.091448,35.006342
+28629,Planet Family Hospital - Nyakoe,3,Basic Health Centre,private,Kisii,-0.614539,34.759535
+32105,Pona Medical Clinic (kadel),2,Medical Clinic,private,Homa Bay,-0.44749,34.578435
+25002,Ponalabs Health Services,2,Medical Clinic,private,Kisii,-0.656764,34.763755
+14015,Ponge Health Center,3,Basic Health Centre,public,Homa Bay,-0.84191,34.45558
+14016,Ponge Health Centre (Suba North),3,Basic Health Centre,public,Homa Bay,-0.52066,34.26754
+18774,Port Florence Clinic,2,Medical Clinic,private,Siaya,0.05627,34.29105
+26149,Port Florence Community Hospital,2,Medical Clinic,ngo,Kisumu,-0.17476,34.92429
+30996,Port Florence Community Hospital - Awasi Clinic,3,Basic Health Centre,private,Kisumu,-0.162756,35.072348
+20243,Port Florence (Ndhiwa),2,Medical Clinic,private,Homa Bay,-0.36528101,37.666263
+14017,Port Florence Hospital,4,Primary care hospitals,private,Kisumu,-0.07429,34.70296
+28130,Presty Health Care Centre,2,Medical Clinic,private,Homa Bay,-0.574029,34.361427
+30942,Prilia Medical Clinic,2,Medical Clinic,private,Kisumu,-0.0975741,34.7786746
+27411,Primecare Medical Centre( Kisumu),2,Medical Clinic,private,Kisumu,-0.08748,34.781383
+25687,Prince Richard Health Care Clinic,2,Nursing Homes,private,Homa Bay,-0.43534,34.20635
+27160,Prof.Lucas Community Health System Hospital,2,Nursing Homes,private,Homa Bay,-0.7707272,34.3540673
+30565,Qasims Hospital Limited,4,Primary care hospitals,private,Kisii,-0.90617,34.79554
+31556,Queen Esther Isebania Modern Hospital LTD,4,Primary care hospitals,private,Migori,-1.242243,34.476447
+29359,Queen Rivers Medical Centre,3,Medical Center,private,Homa Bay,-0.44716,34.88966
+23787,Queenteric Annex Hospital,4,Primary care hospitals,private,Siaya,-0.0920286,34.2572531
+28240,Queenteric Annex Nursing Home,3,Nursing Homes,ngo,Kisumu,-0.14944,34.82661
+18786,Nyandusi,2,Medical Clinic,private,Siaya,-0.10618,34.14956
+31609,Quintas Medical Centre Limited,3,Comprehensive Health Centre,private,Kisii,-0.6574391,34.7709286
+20575,R.R.M.T.D Ropment Medical Center,3,Medical Center,private,Kisii,-0.5617767,37.051295
+14018,Rabar Health Centre,3,Basic Health Centre,public,Siaya,0.14334,34.19299
+24745,Rabel Dispensary,2,Dispensary,public,Siaya,-0.3247428,34.3308672
+14020,Rabuor Sub county Hospital,4,Primary care hospitals,public,Kisumu,-0.15333,34.8299
+24820,Rachar Health Centre,3,Basic Health Centre,public,Homa Bay,-0.48881,34.56541
+14021,Rachar Sugar Belt Hospital,4,Primary care hospitals,private,Kisumu,-0.15497,35.19964
+13638,Rachuonyo East Sub-County Hospital,4,Primary care hospitals,public,Homa Bay,-0.42077,34.87435
+30535,Radienya Community Hospital,2,Dispensary,private,Homa Bay,-0.6608315,34.3499759
+18722,Radienya Dispensary,2,Dispensary,public,Kisumu,-0.43482,34.971472
+14023,Radier Dispensary,2,Dispensary,public,Siaya,-0.02495,34.07347
+14024,Rae Dispensary,2,Dispensary,public,Kisumu,-0.2382,34.95691
+25182,Rae Kondiala Dispensary,2,Dispensary,public,Migori,-0.838226,34.420006
+25782,Rafiki Medical Clinic Sega,2,Medical Clinic,private,Siaya,0.263509,34.225484
+14025,Raganga Health Centre,3,Comprehensive Health Centre,public,Kisii,-0.60166,34.71288
+14026,Rageng'ni Dispensary,2,Dispensary,public,Siaya,-0.28196,34.38472
+26712,Raguda Healthcare Medical Clinic,2,Medical Clinic,private,Migori,-1.097097,34.45512
+18530,Ragwe Health Centre,3,HEALTH CENTRE,public,Homa Bay,-0.52177,34.66174
+14027,Railways Dispensary (Kisumu),2,Dispensary,public,Kisumu,-0.10109,34.74821
+14049,Raitigo Dispensary,2,Dispensary,public,Nyamira,-0.86198,35.01653
+25258,Rakedenn Medical,3,Medical Center,private,Nyamira,-0.50087,34.880352
+21482,Rakwaro Health Centre,3,Basic Health Centre,public,Homa Bay,-0.35495,34.75609
+14028,Ram Hospital,4,Primary care hospitals,private,Kisii,-0.6743,34.77374
+14029,Ramasha Health Centre,3,Basic Health Centre,public,Kisii,-0.89348,34.9731
+20620,Ramba Health Centre,3,Basic Health Centre,public,Nyamira,3.1245397,41.105955
+17437,Rambugu Dispensary (Rarieda),2,Dispensary,public,Siaya,-0.09399,34.35616
+16789,Rambula Dispensary,2,Dispensary,public,Siaya,0.20667,34.3044
+20331,Ramula Dispensary,2,Dispensary,public,Kisumu,-3.197913,40.105451
+14030,Ramula Health Centre,3,Basic Health Centre,public,Siaya,0.00116,34.52851
+17521,Randago Dispensary,2,Dispensary,public,Siaya,0.01429,34.29287
+24016,Randburg Community Hospital,4,Primary care hospitals,private,Kisumu,-0.203891,34.851471
+22493,Randhore Health Center,3,Basic Health Centre,public,Homa Bay,-0.71414,34.25825
+14032,Ranen (SDA) Dispensary,2,Dispensary,faith,Migori,-0.85845,34.56562
+31576,Ranen Hillview Medicare,3,Medical Center,private,Migori,-0.862814,34.566395
+23975,Ranen ochuna medical centre,2,Medical Center,private,Migori,-0.86208,34.5665367
+14033,OUR LADY F LOURDES RANGALA MISSION HOPSPITAL,4,Primary care hospitals,faith,Siaya,0.15529,34.33179
+14035,Rangwe (SDA) Dispensary,2,Dispensary,faith,Homa Bay,-0.59816,34.5836
+22962,Rangwe Hometown Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.624121,34.58135
+32066,Ranjira Dispensary,2,Dispensary,public,Migori,-0.881234,34.524712
+14037,Rapcom Nursing and Maternity Home,3,Comprehensive Health Centre,private,Migori,-0.81296,34.56866
+28574,Rapedhi Health Center,3,Basic Health Centre,public,Homa Bay,-0.7620357,34.3537419
+32038,Rapha Medical E.N.T Clinic - Siaya,2,Medical Clinic,private,Siaya,0.0567678,34.2944283
+30557,Rapoder Medical Clinic,2,Medical Clinic,private,Siaya,0.0425067,34.3320567
+23441,Rapogi Dispensary,2,Dispensary,public,Siaya,-0.156782,34.134457
+29343,Rapogi Health Centre,3,Basic Health Centre,public,Homa Bay,-0.594281,34.669911
+31797,Rapora Dispensary,2,Dispensary,public,Homa Bay,-0.5334776,34.3123402
+14038,Rariw Health Centre,2,Basic Health Centre,public,Homa Bay,-0.58085,34.61745
+14039,Raruowa Health Centre,3,Basic Health Centre,faith,Homa Bay,-0.41175,34.55658
+29681,RATADO TUMAINI HEALTH CARE,2,Medical Center,private,Siaya,0.154304,34.134403
+26802,Ratanga Health center,3,Basic Health Centre,public,Homa Bay,-0.7532997,34.2907498
+32047,Ravinna Hospital Limited,3,Nursing Homes,private,Kisii,-0.817278,34.732583
+21534,Rayudhi Health Center,3,Basic Health Centre,public,Homa Bay,-0.81387,34.28677
+14102,Regaol Barnabas Medical Centre,2,Medical Center,faith,Migori,-1.06209,34.457
+30993,Rehema Hospice and Clinic Limited,3,Medical Clinic,faith,Homa Bay,-0.4796,34.8476
+20426,Relief Medical Clinic,2,Medical Clinic,private,Siaya,-1.21679,36.65525
+24770,Relyne Medical Centre,2,Medical Clinic,private,Migori,-0.754811,34.582721
+17593,Remba Health Centre,2,Basic Health Centre,public,Homa Bay,-0.45659,33.93154
+31202,Remsa Medical Centre,2,Medical Center,private,Migori,-1.234834,34.4918698
+14042,Rera Health Centre,3,Basic Health Centre,public,Siaya,-0.00521,34.448
+14043,Reusse Troyer Health Centre,3,Basic Health Centre,faith,Migori,-1.0484,34.50899
+16981,Riakinaro Health Centre,3,Basic Health Centre,public,Nyamira,-0.60655,34.95719
+14044,Riakworo Dispensary,2,Dispensary,faith,Nyamira,-0.691942,34.9921
+23195,Riamoni disp,2,Dispensary,public,Nyamira,-0.705316,35.005413
+14045,Riana Health Centre,3,Basic Health Centre,public,Kisii,-0.65744,34.66423
+20291,Rianyambweke Dispensary,2,Dispensary,public,Nyamira,-0.491977,34.963444
+14046,Riat Dispensary,2,Dispensary,public,Kisumu,-0.02097,34.66381
+14047,Riat Dispensary (Migori),2,Dispensary,public,Migori,-0.8362,34.22965
+14048,Riechieri Health Centre,3,Basic Health Centre,public,Nyamira,-0.51133,34.99915
+14050,Rigoko Dispensary,2,Dispensary,public,Nyamira,-0.80516,34.99954
+27605,Rigoma Medical Centre,2,Medical Clinic,private,Nyamira,-0.72618857,34.92568804
+17347,Rikendo Dispensary,2,Dispensary,public,Kisii,-0.8025095,34.843729
+17678,Rikenye Dispensary (Masaba),2,Dispensary,public,Nyamira,-0.74649,34.94432
+28314,Ringa Community Hospital LTD,3,Nursing and Maternity Home,private,Homa Bay,-0.47043,34.85254
+23432,Ringa Health Centre,3,Basic Health Centre,public,Homa Bay,-0.48061,34.87606
+25792,Ringa Vinmas Hospital,3,Primary care hospitals,private,Homa Bay,-0.4704338,34.8525445
+17710,Ringiti Health Centre,2,Basic Health Centre,public,Homa Bay,-0.46089,33.94547
+22458,Riobara Dispensary,2,Dispensary,public,Kisii,-0.787536,34.819128
+24775,Riochanda Nursing Home,3,Nursing Homes,private,Nyamira,-0.5016741,34.8817779
+14052,Riokindo Health Centre,3,Basic Health Centre,faith,Kisii,-0.88487,34.7322
+26150,Riombisi Dispensary (Masaba),2,Dispensary,public,Nyamira,-0.68249,34.97094
+23191,Riontonyi Dispensary,2,Dispensary,public,Nyamira,-0.74484,35.05856
+26236,Riosiri Centre Medical Clinic-Rongo,2,Medical Clinic,private,Migori,-0.76894,34.62439
+28580,Riosoti Dispensary,2,Dispensary,public,Kisii,-0.77669,34.93133
+14054,Riotanchi Health Centre,3,Basic Health Centre,public,Kisii,-0.70679,34.71659
+14055,Ritumbe Health Centre,3,Basic Health Centre,faith,Kisii,-0.91962,34.84671
+24058,Riverside Medical Clinic,2,Medical Clinic,private,Kisii,-0.7950459,34.7251532
+26200,Riyabo Dispensary,2,Dispensary,public,Kisii,-0.8613327,34.7947087
+18259,Riyadh Medical Clinic,2,Medical Clinic,private,Siaya,0.21003,34.18606
+14056,Roadblock Clinic,2,Medical Clinic,private,Homa Bay,-0.72947,34.36915
+29354,Roblessing Medical Centre,3,Medical Center,private,Nyamira,-0.470674,34.935788
+32070,Rodi Agape Community Medical Centre,3,Medical Center,private,Homa Bay,-0.62659,34.50496
+28287,Rodi Canaan Medical Center,2,Medical Clinic,private,Homa Bay,-0.6265294,34.5030922
+14057,Rodi Health Centre,3,Basic Health Centre,public,Kisumu,-0.1188,34.57262
+31137,Romicure Medical Cinic,3,Medical Clinic,private,Migori,-1.0377295,34.3736917
+25931,Romieva Medical Center - Etago,4,HOSPITALS,private,Kisii,-0.96611,34.67915
+23888,Rongo Bahati Medical Centre,2,Medical Clinic,private,Migori,-0.75576,34.60277
+20647,Rongo University Medical Center,2,Medical Clinic,public,Migori,-3.3965335,38.5548201
+18068,Rosewood Nursing Home,3,Nursing Homes,private,Migori,-0.76264,34.60917
+14060,Rota Health Centre,3,Basic Health Centre,public,Kisumu,-0.09282,34.6749
+26661,Rotriz Medicare Limited (Kenyenya),2,Medical Clinic,private,Kisii,-0.89075259,34.73158819
+17732,Royal Clinic,2,Medical Clinic,private,Nyamira,-0.694598,35.05416
+29626,Royal Dental Clinic (Migori),2,Medical Clinic,private,Migori,-1.0626504,34.4716423
+23164,Royal Medical Center Clinic,2,Medical Clinic,private,Siaya,-0.0711,34.0675
+31467,Royal Medical Hospital & Maternity Home Limited Doctors Plaza,3,Medical Clinic,private,Migori,-0.752327,34.598393
+14061,Royal Medical Hospital and Maternity Home Limited,4,Primary care hospitals,private,Migori,-0.75951,34.59881
+25510,Royal Victoria Hospital,3,Basic Health Centre,private,Siaya,0.09364,34.539028
+30995,Rucevo Medical Health Service,2,Medical Clinic,private,Kisii,-0.5915689,34.84642
+21304,Ruma Ubuntu Afya Clinic,2,Medical Clinic,private,Siaya,-0.23085,34.335239
+18416,Ruma Youth Friendly VCT (Rarieda),2,Medical Clinic,private,Siaya,-0.22119,34.33526
+14062,Rusinga Dispensary,2,Dispensary,public,Kisii,-0.80165,34.79143
+17594,Rusinga Island of Hope Humanist Health Centre,3,Medical Clinic,private,Homa Bay,-0.42356,34.14039
+14063,Rwambwa Sub-county Hospital,4,Primary care hospitals,public,Siaya,0.11455,34.09324
+24451,Sabatia Eye Hospital Kisumu Clinic,2,Medical Clinic,faith,Kisumu,-0.1068,34.75649
+24786,Sadik Med Care,2,Medical Clinic,private,Siaya,0.09983,34.538573
+14064,Sagam Community Hospital,4,Primary care hospitals,private,Siaya,0.05607,34.54176
+28868,Salama Cancer Centre Ltd,3,Medical Center,private,Kisumu,-0.0836,34.7682
+29125,Samarita Medical Center,2,Medical Center,private,Siaya,0.261188,34.227064
+32296,Sameta Medicare Centre,3,Medical Center,private,Kisii,-0.79823,34.7259
+14065,Samora Medical centre,2,Medical Clinic,private,Nyamira,-0.53112,34.98774
+14066,Sango Rota Health centre,3,Basic Health Centre,public,Kisumu,-0.34422,34.88895
+32130,Santiro Medical Center,3,Medical Center,private,Kisumu,-0.177998,35.265115
+14068,Saradidi Dispensary,2,Dispensary,public,Siaya,-0.11288,34.39692
+24267,Sare family medical centre,2,Medical Center,private,Migori,-0.9065225,34.5316221
+27101,Scenic Healthcare,3,Basic Health Centre,ngo,Kisumu,-0.16492,35.06694
+14071,Sega Cottage Hospital,4,Primary care hospitals,private,Siaya,0.25934,34.22549
+14072,Sega Dispensary,2,Dispensary,public,Siaya,0.26353,34.2271
+14073,Sega Mission Hospital,4,Primary care hospitals,faith,Siaya,0.26353,34.2271
+16790,Segere Dispensary,2,Dispensary,public,Siaya,0.11233,34.24462
+14074,Seka Health Centre,3,Basic Health Centre,public,Homa Bay,-0.73846,34.13543
+14076,Sengera Health Centre (Gucha),3,Basic Health Centre,faith,Kisii,-0.86483,34.7203
+30002,Senye Medical Center,2,Medical Center,private,Migori,-1.001412,34.101401
+14077,Serawongo Dispensary,2,Dispensary,public,Siaya,-0.15221,34.13437
+22380,Sere Dispensary,2,Dispensary,public,Nyamira,-0.50836,34.97104
+30523,Setellite Blood Transfusion Centre Nyamaiya,3,Basic Health Centre,public,Nyamira,-0.51896,34.914372
+20028,Shalom Reru Medical Clinic,2,Medical Clinic,private,Kisumu,3.94136,41.86126
+21540,Shelter of Hope Medical clinic,2,Medical Clinic,private,Homa Bay,-0.484855,34.59999
+29224,Shepher Lifecare Medical Clinic,3,Medical Center,private,Kisumu,-0.272013,34.951801
+28816,Shifa Taqwa Medical Centre,3,Medical Center,private,Kisumu,-0.1238537,34.7922027
+30489,Shukran Homabay Community Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.52604,34.45559
+14079,Siabai Makonge Dispensary,2,Dispensary,public,Migori,-1.333476,34.70867
+18426,Siala Kaduol,2,Dispensary,public,Siaya,0.00102,34.460021
+14081,Siaya Medical Centre,2,Primary care hospitals,private,Siaya,0.06702,34.28735
+30117,Siaya Satellite Blood Transfusion Centre,4,Primary care hospitals,public,Siaya,0.06285,34.28606
+14082,Sibuoche Dispensary,2,Dispensary,public,Migori,-0.96494,34.37522
+14083,Sieka Dispensary,2,Dispensary,public,Kisii,-0.57337,34.76402
+31464,Sifu Dispensary,2,Dispensary,public,Siaya,-0.124006,34.099244
+14084,Sifuyo Health centre,3,Basic Health Centre,public,Siaya,0.15086,34.12707
+14085,Sigomere Subcounty Hospital,4,Primary care hospitals,public,Siaya,0.1963,34.3645
+14086,Sigoti Health Centre,3,Basic Health Centre,public,Kisumu,-0.34667,34.97091
+14087,Sikalame Health Centre,3,HEALTH CENTRE,public,Siaya,0.16876,34.4051
+31135,Silka medical centre,3,Basic Health Centre,private,Homa Bay,-0.3554083,34.5450583
+14088,Simba Opepo Health Centre,3,Basic Health Centre,public,Kisumu,-0.0475,34.79305
+14090,Simbiri Nanbell Health Centre,3,Medical Clinic,private,Homa Bay,-0.42618,34.70728
+14091,Simenya Health Centre,3,Basic Health Centre,public,Siaya,0.15676,34.36433
+17140,Sirate Dispensary (Manga),2,Dispensary,public,Nyamira,-0.659661,34.919307
+14093,Sirembe Dispensary,2,Dispensary,public,Siaya,0.09503,34.4
+31778,Sirime Clinic,2,Medical Clinic,private,Homa Bay,-0.7790967,34.257625
+29274,Sirime Medical Cinic,2,Medical Clinic,private,Homa Bay,-0.721462,34.27231
+17051,Siruti Dispensary,2,Dispensary,public,Migori,-0.87812,34.50121
+24927,Sismexy Diagnostic and Medical Centre,2,Medical Clinic,private,Kisii,-0.590451,34.852299
+23910,Skyteam Medical Clinic,2,Medical Clinic,private,Kisumu,-0.14096,34.735666
+14096,Sondu Sub County Hospital,4,Primary care hospitals,public,Kisumu,-0.37906556,35.001113
+27221,Songoh Dispensary,3,Dispensary,public,Kisumu,-0.0712332,35.18194931
+24990,Sori Lakeside Clinic Mbita,3,Medical Center,private,Homa Bay,-0.43491,34.211888
+23677,Sori Lakeside Hospital (Sindo),4,Primary care hospitals,private,Homa Bay,-0.5432629,34.1681081
+23674,Sori Lakeside Hospital Annex-Nyatike,4,Primary care hospitals,private,Migori,-0.978292,34.282507
+25079,SORI LAKESIDE HOSPITAL- NDHIWA,3,Nursing and Maternity Home,private,Homa Bay,-0.7221118,34.3231261
+14098,Sori Lakeside Nursing and Maternity Home,3,Comprehensive Health Centre,ngo,Migori,-0.84103,34.15471
+14099,Sosera Health Centre,3,Basic Health Centre,public,Kisii,-0.8623,34.98804
+14100,Sotik Highlands Dispensary,2,Dispensary,private,Nyamira,-0.58546,35.05137
+30868,Speransa Health Care Limited -Borabu,2,Dispensary,private,Nyamira,-0.5988189,34.9963005
+29877,Springfield Medical And Vision Centre,2,Medical Clinic,private,Kisii,-0.659335,34.772714
+30641,St Absalom Wellness Midical Clinic,2,Medical Clinic,private,Siaya,0.02448,34.28205
+20668,St Agnes Health Care Clinic,2,Medical Clinic,private,Kisii,-1.117493,37.009542
+14101,St Akidiva Memorial Hospital,4,Primary care hospitals,private,Migori,-1.16889,34.451
+22883,St. Akidiva Mindira Clinic - Isibania,2,Medical Clinic,private,Migori,-1.23491,34.48352
+20020,St Akidiva Mindira Hospital - Mabera,4,Primary care hospitals,private,Migori,3.7287,35.1985
+23988,St Askad Medical clinic,2,Medical Clinic,private,Migori,-1.0189168,34.5824277
+13822,Mosocho Health Centre,3,Comprehensive Health Centre,faith,Kisii,-0.60007,34.74206
+14103,St Camillus Mission Hospital,4,Primary care hospitals,faith,Migori,-0.8123,34.1983
+14104,St Clare Bolo Health Centre,3,Basic Health Centre,faith,Kisumu,-0.34803,34.87407
+14106,St Elizabeth Chiga Health Centre,3,Basic Health Centre,faith,Kisumu,-0.09891,34.84461
+13739,St Elizabeth Lwak Mission Health Centre,3,Basic Health Centre,faith,Siaya,-0.13,34.35
+31989,Masimba Mission Hospital,,Basic Health Centre,faith,Kisii,-0.874561,34.941876
+25584,St James Life Care Hospital,3,Basic Health Centre,private,Siaya,0.187189,34.315073
+24537,St James Opticals Health Services,2,Medical Clinic,private,Homa Bay,-0.518432,34.458034
+16870,St Jane Nursing Home,3,Comprehensive Health Centre,faith,Kisumu,-0.33158,34.8456
+14109,St John's Karabach Dispensary,2,Dispensary,private,Homa Bay,-0.5887511,34.6943573
+23800,St Johns Medical Clinic,2,Medical Clinic,private,Siaya,-0.03132,34.46532
+16882,St Jones &Ring Road Health Clinic,2,Medical Clinic,private,Kisumu,-0.12409,34.75811
+14110,St Joseph Mission Hospital,4,Primary care hospitals,faith,Migori,-1.070833,34.474722
+13936,St Joseph's Nyansiongo Health Centre,3,Basic Health Centre,faith,Nyamira,-0.79446,35.01508
+14111,St Joseph's Obaga Dispensary,2,Dispensary,public,Siaya,-0.20671,34.32469
+14113,St Jude's Clinic,2,Medical Clinic,private,Kisumu,-0.08062,34.7709
+14114,St Kizito Health Centre,3,Basic Health Centre,faith,Migori,-1.1914,34.61312
+14117,St Luke's Hospital,4,Primary care hospitals,private,Kisumu,-0.10616,34.76167
+14118,St. Mark's Lela Health Centre,3,Basic Health Centre,public,Kisumu,-0.07363,34.69519
+26960,St Mary Kachungo Best Medical Clinic,2,Medical Clinic,private,Migori,-0.83103,34.15471
+24850,St Mary's Desimoah Nursing Home,3,Nursing Homes,private,Siaya,0.039035,34.217621
+16418,St Mary's Yala Dispensary,2,Dispensary,public,Siaya,0.09468,34.53172
+20037,St Mathews Kandaria Dispensary,2,Dispensary,public,Siaya,3.00023,35.10023
+14059,St Mercelline Roo Health centre (Suba),2,Basic Health Centre,faith,Homa Bay,-0.55831,34.12547
+14120,St Monica Hospital,4,Primary care hospitals,faith,Kisumu,-0.0422,34.76971
+29853,St Monica Oboke,3,Basic Health Centre,faith,Migori,-0.79817,34.51248
+30951,St Mother Teresa Health Care,3,Medical Center,private,Kisii,-0.711646,34.748853
+24863,St Patrick Clinic KMMA (CAITHS),2,Medical Clinic,private,Homa Bay,-0.432404,34.157254
+14123,St Paul Dispensary,2,Dispensary,faith,Siaya,0.16325,34.29315
+14124,St Paul's Mission Hospital,3,Primary care hospitals,faith,Homa Bay,-0.52283,34.46236
+22384,St. Raphael,2,Dispensary,public,Siaya,0.161544,34.236226
+14125,St Ruth Clinic,2,Medical Clinic,private,Nyamira,-0.61233,35.02924
+14127,St Vincent Clinic (Kisumu East),2,Medical Clinic,private,Kisumu,-0.08018,34.76608
+14128,St Vincents De Paul Health Centre,3,Basic Health Centre,faith,Kisumu,-0.16969,35.23278
+24305,St. Christopher Dama Community Clinic,2,Medical Clinic,private,Kisumu,-0.108641,34.515529
+31144,St. Francis Hillside Medicare,3,Medical Center,private,Kisumu,-0.100077,34.752505
+26569,St. Helier Health Care Services,3,Medical Center,private,Kisumu,-0.10724702,34.752279
+28241,St. Jenipher Medical Centre,2,Medical Center,ngo,Kisumu,-0.16037,35.07463
+17036,St. John's Nyabite,2,Medical Clinic,private,Nyamira,-0.54529,34.92065
+25071,St. Lucia Medical Centre,3,Medical Center,private,Kisumu,-0.1299234,34.8051234
+25039,St. Marcella Medical Clinic,2,Medical Clinic,private,Migori,-1.09781,34.54195
+32069,St. Michael's Koliech Medical Clinic,2,Medical Clinic,faith,Homa Bay,-0.3663826,34.5253551
+24285,St. Nkiria Medical Centre,3,Medical Center,private,Migori,-1.12429,34.53333
+23290,St. Paul's Dawa Medical clinic,2,Medical Clinic,private,Migori,-0.955985,34.514737
+13795,St. Peters Clever Health Centre,3,Basic Health Centre,faith,Homa Bay,-0.39283,34.77083
+32138,ST. Philips ACK Oruba Dispensary,2,Dispensary,faith,Migori,-0.968396,34.527823
+25504,St. Rita Esperanza Medical Clinic,2,Medical Clinic,private,Kisumu,-0.1339102,34.807862
+28482,St.Camillus Sukari Dispensary,2,Dispensary,faith,Homa Bay,-0.8198406,34.3806192
+23741,St.Georges Medical Center,2,Medical Clinic,private,Kisumu,-0.12508,34.79105
+27260,St.Joshua Medical Clinic,2,Medical Clinic,private,Kisumu,-0.116264,34.786922
+26668,St.Lawrence Hospital (Rangwe),4,Primary care hospitals,private,Homa Bay,-0.59654,34.59108
+20364,St. Mary's Ringa Health Centre,3,Comprehensive Health Centre,faith,Homa Bay,1.00937001,35.10086001
+30025,st.Newreb Hospital,5,Secondary care hospitals,private,Kisumu,-0.316481,34.99997
+22922,ST.TERESA ASANTE NAGOYA DISPENSARY,2,Dispensary,faith,Homa Bay,-0.607908,34.648767
+24908,Star Heal Medical Clinic,2,Medical Clinic,private,Migori,-1.16404,34.445416
+23543,Star Hospital Kisumu -Annex,4,Primary care hospitals,private,Kisumu,-0.098223,34.792382
+14129,Star Maternity & Nursing Home,3,Basic Health Centre,private,Kisumu,-0.12177,34.75308
+25301,STEVLET MEDICAL CLINIC,2,Medical Clinic,private,Siaya,0.174628,34.2600022
+17700,Stops Medical Clinic Kenya Ltd,2,Medical Clinic,private,Kisumu,-0.08295,34.77473
+18053,Suba medical center,2,Medical Clinic,private,Migori,-1.100262,34.396807
+13798,Suba North Sub-County Hospital,4,HOSPITALS,public,Homa Bay,-0.42249,34.20819
+14130,Suba Sub-Couty Hospital,4,Primary care hospitals,public,Homa Bay,-0.59857,34.1675
+14131,Suguta Sub County Hospital,4,Primary care hospitals,public,Kisii,-0.92291,34.6488
+14133,Sumba Community Dispensary,2,Dispensary,public,Siaya,0.0856,34.09344
+23159,Summit MC (Chepilat),2,Medical Clinic,private,Nyamira,-0.68654,35.05121
+23158,Summit Medical Clinic (Nyansiongo),2,Medical Clinic,private,Nyamira,-0.757934,35.014999
+14134,Suna Nursing and Maternity Home,3,Basic Health Centre,private,Migori,-1.07079,34.46621
+14135,Suna Rabuor Dispensary,2,Dispensary,public,Migori,-1.086,34.58545
+17175,Sunga Dispensary,2,Dispensary,public,Kisumu,-0.0339,34.58966
+14137,Sunrise Clinic,2,Medical Clinic,private,Homa Bay,-0.51163,34.73432
+24932,Sustainable Action Plus Clinic,2,Medical Clinic,private,Siaya,0.108592,34.281038
+14138,Swindon Clinic,2,Medical Clinic,private,Homa Bay,-0.48705,34.76996
+24252,Sydo Plus Healthcare,2,Medical Clinic,private,Homa Bay,-0.3698339,34.6007587
+30487,Synergy Clinics Limited-Kisumu,4,Primary care hospitals,private,Kisumu,-0.08575,34.76692
+14139,Tabaka Mission Hospital,5,Secondary care hospitals,faith,Kisii,-0.74452,34.6665
+24253,tabaka satelite clinic,2,Medical Clinic,faith,Kisii,-0.6923571,34.6830793
+14140,Takawiri Health Centre,2,Basic Health Centre,public,Homa Bay,-0.47441,34.08651
+17170,Tala Health Centre,3,Basic Health Centre,public,Homa Bay,-0.44364,34.83802
+14141,Tamu Health Centre,3,Basic Health Centre,public,Kisumu,-0.10022,35.20432
+14142,Taracha,3,Basic Health Centre,public,Kisii,-0.76113,34.8574
+14143,Taragai Dispensary,2,Dispensary,public,Migori,-1.28725,34.69593
+22981,Taragwiti Dispensary,2,Dispensary,public,Migori,-1.229688,34.512313
+27414,Tatro Dispensary,2,Dispensary,public,Siaya,0.128779,34.547335
+14070,Tayyiba Medical Centre,4,Medical Center,faith,Kisumu,-0.10062,34.75038
+24344,Ted Rayner Memorial Clinic,2,Medical Clinic,faith,Homa Bay,-0.49393749,34.850332
+24422,Tegemeo ENT Medical Centre,2,Medical Clinic,private,Kisii,-0.65132,34.77133
+20408,Tekelza Dice Kisii(LVCT),2,Medical Clinic,ngo,Kisii,-0.96981,37.65654
+28128,TEMAK Medical Clinic,2,Medical Clinic,private,Kisumu,-0.07837,34.79815
+28759,Temo Health Centre,3,Basic Health Centre,public,Homa Bay,-0.396253,34.18047
+26050,Termary Health Care Nursing Home,3,Nursing Homes,private,Homa Bay,-0.4618,34.5584
+27115,The Aga Khan Health Services (Migori),3,Medical Center,private,Migori,-1.0580675,34.4753058
+30158,The A.A Family,3,Medical Center,private,Homa Bay,-0.51414941,34.7364578
+27127,The Fair Medical Centre,2,Medical Clinic,private,Kisii,-0.66012,34.76324
+18415,The Hope Medical Centre-Awasi,3,Medical Center,faith,Kisumu,-0.16453,35.07167
+26148,The Life Gate Health Care Clinic,2,Medical Clinic,ngo,Kisumu,-0.17205,34.92226
+30673,The Nairobi Family & Maternity Hospital (Nyamira),3,Nursing and Maternity Home,private,Nyamira,-0.566705,34.936418
+23961,Gynocare Kisii,4,Primary care hospitals,private,Kisii,-0.6646621,34.7760321
+20073,Thim Jope Dispensary,2,Dispensary,public,Migori,-1.01599,34.56081
+16278,Thim Lich Dispensary,2,Dispensary,public,Migori,-0.89145,34.32067
+14146,Tinga Health Centre,3,Basic Health Centre,public,Nyamira,-0.60608,34.89112
+14147,Tingare Health Centre,3,HEALTH CENTRE,public,Siaya,0.2588,34.3857
+14148,Ting'wangi Health Centre,3,Comprehensive Health Centre,public,Siaya,0.02448,34.28293
+32149,Tiptop Medical Clinic,2,Medical Clinic,private,Kisii,-0.91239,34.79392
+14149,Tisinye Health Centre,3,Basic Health Centre,public,Migori,-1.24648,34.56746
+24578,Tom Mboya University,3,Medical Center,public,Homa Bay,-0.53061,34.46333
+31753,Tombe Family Health Care,3,Medical Center,private,Nyamira,-0.65242,34.87114
+14151,Tombe Health Centre (Manga),3,Basic Health Centre,public,Nyamira,-0.65035,34.87068
+14152,Tonga Health Centre,3,Basic Health Centre,faith,Homa Bay,-0.69311,34.12379
+26862,Tongeri Dispensary (Kenyenya),2,Dispensary,public,Kisii,-0.9434338,34.7704463
+32051,Tongeria Dispensary,2,Dispensary,public,Migori,-1.16407,34.508095
+19612,Toric's Nursing Home,3,Comprehensive Health Centre,private,Homa Bay,0.05063,37.65441
+24234,Tudor Health care (Suba),3,Medical Center,private,Homa Bay,-0.54087,34.16841
+24993,Tudor Health Clinic,2,Medical Clinic,private,Homa Bay,-0.438318,34.217668
+32088,Tulu Dispensary,2,Dispensary,public,Migori,-0.971688,34.154064
+18557,Tumaini DICE - Asembo Bay (Rarieda),2,Medical Clinic,ngo,Siaya,-0.183663,34.385892
+20523,Tumaini DiCE Kisumu,2,Dispensary,ngo,Kisumu,-0.68181,37.35528
+25247,Tumaini Kopere Health Care Services,2,Medical Clinic,private,Kisumu,-0.036588,35.182283
+13764,Tumaini medical Clinic,2,Medical Clinic,private,Homa Bay,-0.54087,34.16841
+20437,Tumaini Welliness Centre,2,Medical Clinic,private,Kisii,-1.03794,37.0885
+27124,Tunta Dispensary,2,Dispensary,public,Kisii,-0.7621077,34.6947734
+18503,Tuungane Centre Awendo,2,Medical Clinic,ngo,Migori,-0.91639,34.52895
+17166,Tuungane Youth Transition Centre,2,Medical Clinic,ngo,Kisumu,-0.08976,34.76629
+27165,Tuwell Medical Clinic,2,Medical Clinic,private,Siaya,-0.050561,34.116493
+29777,Udimba Dispensary,2,Dispensary,public,Siaya,-0.131845,34.253395
+14155,Ugina Health Centre,3,Basic Health Centre,public,Homa Bay,-0.47813,33.98636
+29904,Ugwe Health Centre,3,Basic Health Centre,public,Kisumu,-0.238479,34.854748
+17532,Uhembo Dispensary,2,Dispensary,public,Siaya,0.08326,34.11391
+14156,Ukwala Sub County Hospital,4,Primary care hospitals,public,Siaya,0.1931,34.18806
+20507,Ulafu Dispensary,2,Dispensary,public,Siaya,-1.944241,37.60699
+14157,Ulanda Mission Dispensary,2,Dispensary,faith,Migori,-1.007708,34.586026
+22406,Uloma Dispensary,2,Dispensary,public,Siaya,0.230158,34.360382
+16791,Umala Dispensary,2,Dispensary,public,Siaya,0.03286,34.3424
+20398,Umbrella Health Clinic,2,Medical Clinic,private,Kisumu,-1.1912655,36.9316844
+17530,Umer Dispensary,2,Dispensary,public,Siaya,0.301615,34.313768
+29488,Unam Medical Centre Limited,3,Medical Center,private,Kisumu,-0.103021,34.752501
+20242,Unga Health Center,3,Basic Health Centre,public,Homa Bay,-0.7598,34.41336
+24788,Ungoe Community Medical and Dental Clinc,2,Medical Clinic,private,Migori,-0.807807,34.241388
+31475,Upendo Happy Cures Clinic,2,Medical Clinic,private,Homa Bay,-0.7320333,34.3684517
+17183,Uradi Health Centre,3,Comprehensive Health Centre,faith,Siaya,0.12156,34.15762
+14159,Urenga Health Centre,3,Basic Health Centre,public,Siaya,0.0161,34.4397
+14160,Uriri Dispensary,2,Dispensary,public,Siaya,0.02944,34.4546
+14161,Uriri Sub County Hospital,4,Primary care hospitals,public,Migori,-0.95232,34.51273
+14162,Usao Health Centre,3,Basic Health Centre,public,Homa Bay,-0.47394,34.38572
+14163,Usenge Dispensary,2,Dispensary,public,Siaya,-0.066475,34.055226
+16664,Usoma Health Centre,3,Basic Health Centre,public,Kisumu,-0.10381,34.71978
+22498,Uthanya Dispensary,2,Dispensary,public,Siaya,0.00104422,34.465031
+14165,Uyawi Sub County Hospital,4,Primary care hospitals,public,Siaya,-0.16139,34.16597
+25330,Uzima Clinic- Mbita,2,Medical Clinic,private,Homa Bay,-0.435604,34.212181
+27355,Uzuri Afya Medical Centre,2,Medical Center,private,Homa Bay,-0.81157,34.35497
+14166,Verna Health Centre,3,Basic Health Centre,faith,Migori,-0.79494,34.58272
+14167,Viagenco Medical Centre,2,Medical Clinic,ngo,Homa Bay,-0.4747,34.28649
+16262,Victoria Clinic,2,Medical Clinic,private,Migori,-1.19417,34.61912
+17376,Victoria Sub District Hospital,4,Primary care hospitals,public,Kisumu,-0.11147,34.75107
+30345,VIKAM Hospital,4,Primary care hospitals,private,Kisumu,-0.009917,34.598507
+30413,Vinald Hospital,3,Medical Center,private,Kisumu,-0.152376,35.073725
+22923,Vine Medical Clinic,2,Medical Clinic,private,Kisii,-0.66123,34.77654
+28594,Vision Edge Opticals & Eye Clinic,2,Medical Clinic,private,Kisumu,-0.10526001,34.7523
+24151,Visiongate Eye Care,2,Medical Clinic,private,Siaya,0.0570683,34.285504
+27168,Wadenya Dispensary,2,Dispensary,public,Siaya,0.237314,34.166855
+16792,Wagai Health Centre,3,Basic Health Centre,public,Siaya,0.05102,34.41679
+17438,Wagoro Dispensary (Rarieda),2,Dispensary,public,Siaya,-0.26793,34.28912
+14168,Wagwe Health Centre,3,Basic Health Centre,public,Homa Bay,-0.34992,34.57419
+30374,Wakinga Community Health Centre,3,Basic Health Centre,ngo,Homa Bay,-0.490941,34.036588
+14169,Wakula Health Centre,3,Basic Health Centre,public,Homa Bay,-0.45066,33.98847
+29049,Wan Township Medical Centre,2,Medical Clinic,private,Siaya,-0.102447,34.278012
+28744,Wandiji Health Centre,3,Basic Health Centre,public,Homa Bay,-0.529991,34.381754
+18283,Wanganga Health Centre,3,Basic Health Centre,public,Kisumu,-0.19317,35.07329
+32240,Wangirabose Dispensary,2,Dispensary,public,Migori,-1.304503,34.692787
+20074,Wangiya Dispensary,2,Dispensary,public,Migori,-1.210814,34.555196
+14170,Wath Onger Health Center,2,Basic Health Centre,public,Migori,-0.95104,34.20796
+29477,Watta Medical Clinic,2,Medical Clinic,private,Homa Bay,-0.414972,34.202255
+14171,Waware Health Centre,2,Basic Health Centre,public,Homa Bay,-0.39117,34.21586
+30414,Well Way Medical Centre,3,Medical Center,private,Kisumu,-0.119229,34.778495
+29779,Ka Ibrahim Wichlum,2,Medical Clinic,private,Siaya,-0.2345,34.2133
+28234,Heart Centre,3,Medical Center,private,Kisumu,-0.094826,34.765545
+14172,Wiga Health Centre,3,HEALTH CENTRE,public,Homa Bay,-0.56622,34.47578
+21537,Wikomimo Dispensary,2,Dispensary,public,Homa Bay,-0.6143142,34.3978779
+19909,Wikondiek Health Centre,3,Basic Health Centre,public,Homa Bay,0.37183,36.04069
+19865,Wikoteng Health Centre,2,Basic Health Centre,public,Homa Bay,-0.616757,34.6326408
+30031,Wilson K'Oduor Memorial Medical Centre,2,Medical Clinic,private,Siaya,0.174002,34.2289777
+24235,Wima Hospital,4,Primary care hospitals,private,Migori,-1.26352,34.65311
+27162,Wincare Medical Centre Chabera,2,Medical Clinic,private,Homa Bay,-0.4167,35.00586
+14173,Winjo Dispensary,2,Dispensary,public,Migori,-1.04869,34.1658
+14174,Wire Dispensary,2,Dispensary,faith,Homa Bay,-0.4885,34.75548
+16279,Yago Dispensary,2,Dispensary,public,Migori,-1.0566,34.17899
+20334,Yago Community Dispensary,2,Dispensary,public,Kisumu,1.363551,35.365521
+27226,Yahweh Medical Centre,2,Medical Center,private,Migori,-1.003178,34.176582
+17069,Yala Health Centre,3,Basic Health Centre,public,Homa Bay,-0.48879,34.671631
+20221,Yoef Mediacl Clinic,2,Medical Clinic,private,Kisumu,-1.51863,37.26922
+26616,Yvonne Marie Medical Centre,3,Medical Center,private,Kisii,-0.9229451,34.8127838
+24369,zap health care solution clinic-ugunja,2,Medical Clinic,private,Siaya,0.183795,34.29287
+25048,Zeva Medical Centre,2,Medical Clinic,private,Kisii,-0.56873,34.83292
+24534,ZIDKIJAH Medical Center,2,Medical Clinic,private,Migori,-0.754811,34.59739

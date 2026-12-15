@@ -1,0 +1,153 @@
+{
+  "criteria": [
+    {
+      "key": "water",
+      "raw_band": "dist_lake_m",
+      "label": "Near Lake Victoria or another lake",
+      "rule": [
+        "decreasing",
+        0,
+        5000
+      ],
+      "log10": false,
+      "weight": 0.3003,
+      "rationale": "Lake Victoria beaches and fishing camps are recurring outbreak sites; untreated lake water is a main transmission route."
+    },
+    {
+      "key": "flood",
+      "raw_band": "flood_hazard",
+      "label": "Flood-prone ground",
+      "rule": [
+        "increasing",
+        0,
+        1
+      ],
+      "log10": false,
+      "weight": 0.2188,
+      "rationale": "Floods overwhelm latrines and contaminate wells, and Nyanza outbreaks often follow them. Low height above the nearest drainage (MERIT HAND), raised to 1 wherever the Global Flood Database recorded a flood."
+    },
+    {
+      "key": "deprivation",
+      "raw_band": "lights",
+      "label": "Low night-time light (poverty proxy)",
+      "rule": [
+        "decreasing",
+        0.5,
+        6
+      ],
+      "log10": false,
+      "weight": 0.1554,
+      "rationale": "Poorer areas have less piped water and safe sanitation; night-time light is a widely used proxy where survey data are coarse."
+    },
+    {
+      "key": "density",
+      "raw_band": "pop_density",
+      "label": "Population density",
+      "rule": [
+        "increasing",
+        1.5,
+        3.5
+      ],
+      "log10": true,
+      "weight": 0.1094,
+      "rationale": "Crowding speeds faecal-oral spread, especially in informal settlements; ramp from ~30 to ~3,000 people/km\u00b2."
+    },
+    {
+      "key": "rain",
+      "raw_band": "rain_mm",
+      "label": "Annual rainfall",
+      "rule": [
+        "increasing_pct",
+        5,
+        95
+      ],
+      "log10": false,
+      "weight": 0.0769,
+      "rationale": "Heavy rain washes faecal matter into water sources."
+    },
+    {
+      "key": "access",
+      "raw_band": "travel_min",
+      "label": "Walking time to a health facility",
+      "rule": [
+        "increasing",
+        0,
+        90
+      ],
+      "log10": false,
+      "weight": 0.0537,
+      "rationale": "Remote communities are treated later, so cases are more likely to die and to spread."
+    },
+    {
+      "key": "river",
+      "raw_band": "dist_river_m",
+      "label": "Near a river or small water body",
+      "rule": [
+        "decreasing",
+        0,
+        3000
+      ],
+      "log10": false,
+      "weight": 0.0377,
+      "rationale": "Rivers, ponds and dams are used for drinking and washing and carry contamination downstream."
+    },
+    {
+      "key": "temperature",
+      "raw_band": "temp_c",
+      "label": "Air temperature",
+      "rule": [
+        "increasing_pct",
+        5,
+        95
+      ],
+      "log10": false,
+      "weight": 0.027,
+      "rationale": "Vibrio cholerae survives and multiplies faster in warmer water."
+    },
+    {
+      "key": "wetness",
+      "raw_band": "twi",
+      "label": "Topographic wetness",
+      "rule": [
+        "increasing_pct",
+        5,
+        95
+      ],
+      "log10": false,
+      "weight": 0.0208,
+      "rationale": "Low, wet ground holds standing water and is where floodwater collects."
+    }
+  ],
+  "ahp": {
+    "lambda_max": 9.5085,
+    "ci": 0.0636,
+    "cr": 0.0438
+  },
+  "class_breaks": [
+    0.2807,
+    0.3066,
+    0.3358,
+    0.4369
+  ],
+  "population_by_class": {
+    "Very low": 1711746,
+    "Low": 1590865,
+    "Moderate": 1371125,
+    "High": 1239049,
+    "Very high": 1016841
+  },
+  "sensitivity": {
+    "runs": 1000,
+    "spread": 0.3,
+    "top_n": 10
+  },
+  "grid": {
+    "bounds": [
+      33.88,
+      -1.42,
+      35.38,
+      0.35
+    ],
+    "res_deg": 0.005
+  }
+}
